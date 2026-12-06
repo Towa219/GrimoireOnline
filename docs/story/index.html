@@ -128,6 +128,18 @@ footer{max-width:36em;margin:4rem auto 0;padding-block:2rem 3rem;border-top:1px 
 }
 @media (prefers-reduced-motion:reduce){#motes{display:none}}
 .lang{position:absolute;top:14px;right:16px;z-index:2;font-family:var(--ui);font-size:.85rem;font-weight:700;text-decoration:none;color:var(--gold);background:rgba(13,16,34,.6);border:1px solid var(--rule);padding:.3rem .8rem;border-radius:2px}.lang:hover{background:rgba(13,16,34,.85)}
+/* 章の映画の欄(動画がある章だけ置く) */
+.chapter-film{max-width:44em;width:100%;margin:1.6rem auto 2.2rem;background:var(--night-2);border:1px solid var(--rule);border-radius:4px;overflow:hidden;box-shadow:0 12px 32px rgba(0,0,0,.42)}
+.film-head{display:flex;align-items:baseline;justify-content:space-between;gap:.35rem 1rem;flex-wrap:wrap;padding:.75rem 1rem;border-bottom:1px solid var(--rule);background:linear-gradient(90deg,var(--gold-soft),rgba(20,24,51,.35))}
+.film-title{display:flex;align-items:baseline;gap:.5em;min-width:0;font-family:var(--serif);font-weight:700;font-size:1rem;line-height:1.5;letter-spacing:.05em;color:var(--ink)}
+.film-title::before{content:"";flex:none;align-self:center;width:0;height:0;border-style:solid;border-width:.36em 0 .36em .6em;border-color:transparent transparent transparent var(--gold)}
+.film-note{font-family:var(--ui);font-size:.76rem;line-height:1.5;color:var(--ink-dim);white-space:nowrap}
+.film-frame{position:relative;width:100%;aspect-ratio:16/9;background:#070914}
+.film-frame video{width:100%;height:100%;display:block;object-fit:contain;background:#070914}
+.film-frame video:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+.film-credit{margin:0;padding:.55rem 1rem .7rem;border-top:1px solid var(--rule);font-family:var(--ui);font-size:.7rem;line-height:1.7;color:var(--muted)}
+.film-credit a{color:var(--ink-dim)}
+@media (max-width:560px){.chapter-film{margin:1.2rem auto 1.8rem}.film-head{padding:.6rem .8rem}.film-title{font-size:.94rem}.film-note{font-size:.72rem}}
 </style>
 
 </head>
@@ -195,6 +207,18 @@ footer{max-width:36em;margin:4rem auto 0;padding-block:2rem 3rem;border-top:1px 
     <h3 id="c0">眠り猫亭の朝</h3>
     <div class="meta"><span class="lv">Lv1〜10</span><span>ロックヒルの町</span><span>ロックヒル西部</span><span>ロックヒル大坑道</span></div>
   </div>
+  <figure class="chapter-film" aria-labelledby="film-c0">
+    <figcaption class="film-head"><span class="film-title" id="film-c0">映画で見る ─ 序章　眠り猫亭の朝</span><span class="film-note">約2分20秒・語りつき</span></figcaption>
+    <div class="film-frame">
+      <video controls preload="none" playsinline crossorigin="anonymous" poster="https://towa219.github.io/GrimoireOnline/story/movie/c0_prologue.jpg" width="1920" height="1080" aria-labelledby="film-c0">
+        <source src="https://towa219.github.io/GrimoireOnline/story/movie/c0_prologue_ja.mp4" type="video/mp4">
+        <track kind="subtitles" srclang="ja" label="日本語" src="https://towa219.github.io/GrimoireOnline/story/movie/c0_prologue_ja.ja.vtt" default>
+        <track kind="subtitles" srclang="en" label="English" src="https://towa219.github.io/GrimoireOnline/story/movie/c0_prologue_ja.en.vtt">
+        <p>この画面では動画を再生できません。<a href="https://towa219.github.io/GrimoireOnline/story/movie/c0_prologue_ja.mp4">動画を開く</a></p>
+      </video>
+    </div>
+    <p class="film-credit">物語のイメージ映像です(ゲームの実際の画面とは異なります)。曲: <a href="https://nagumorizu.com/" target="_blank" rel="noopener">なぐもりずの音楽室</a>「Fight-Against-the-Thunderstorm」 ／ 声: VOICEVOX:冥鳴ひまり・VOICEVOX:白上虎太郎・VOICEVOX:雀松朱司・VOICEVOX:離途・VOICEVOX:東北イタコ・VOICEVOX:春日部つむぎ・VOICEVOX:中部つるぎ</p>
+  </figure>
   <div class="col">
     <p>山あいの町ロックヒル。宿屋「眠り猫亭」の藁の匂いで、あなたは目を覚ます。ポケットには少しのグリムと、どこで手に入れたのかも思い出せない一枚の紙切れ──それが、空から散った魔導書の頁の一枚だとは、まだ知らない。</p>
     <p>東門の衛兵は言う。「外に出るなら魔物に気をつけろ」。西部の野でゴブリンを追い、鬼ラビットを狩り、町の人の困りごとを片付けるうちに、あなたの名前は少しずつ町に知られていく。</p>
@@ -440,6 +464,10 @@ footer{max-width:36em;margin:4rem auto 0;padding-block:2rem 3rem;border-top:1px 
     x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fillStyle='rgba(227,184,98,'+(.35+Math.sin(p.a)*.25)+')';x.fill()}requestAnimationFrame(tick)}
   size();make();tick();addEventListener('resize',()=>{size();make()});
 })();
+</script>
+<script>
+// 映画の欄: 1本を再生したら、ほかの再生中の動画を止める
+(function(){const vs=document.querySelectorAll('.chapter-film video');vs.forEach(v=>v.addEventListener('play',()=>{vs.forEach(o=>{if(o!==v&&!o.paused)o.pause()})}))})();
 </script>
 </body>
 </html>
