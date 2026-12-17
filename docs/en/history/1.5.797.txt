@@ -1,0 +1,32 @@
+v1.5.797 (2026-12-18)
+
+Changes
+- Quitting the game now uses the same 5-second seated countdown as logging out. It cannot be chosen during combat and stops automatic actions when accepted.
+- Opening a Mailbox now selects the first mail with an unclaimed item or Grim in the receive pane.
+- Updated the field controller layout: the Jump and Attack buttons have changed, and equipment and the map are easier to open. See "Playing with a Controller" in the guide for the new layout.
+- After winning a Trial of Mastery, a message now guides you to report to the Job Instructor, with updated report dialogue.
+- Sped up command cursor movement in Auto-Hunt Mode and adjusted the timing between opening a window and confirming a command.
+- After your first victory in a party battle arena story fight, the game now waits until you finish the story's final page before returning you.
+- In the party battle arena, a strong foe's wind attack now makes you slide across the floor instead of launching you into the air.
+- Joining the defeat of a Dusk Harbinger or Dusk Lord now mails you a voucher for guaranteed Grim and Essences, once per day for each.
+- Added a Phantom Shard Exchange Keeper to the party battle arena, where shards can be exchanged for materials, Essences, and vouchers. The arena's stele also exchanges shards for Essences or a Feather to Town once per day.
+- Phantom Shards can now be used at a Smithing Station to craft a Phantom Earring, Phantom Cloak, Phantom Belt, or Phantom Shield. Failed crafting does not consume the shards (other materials follow the usual rules).
+- Phantom Shards can no longer be deposited into Account Storage. Shards already stored can still be withdrawn.
+- Melee normal-attack hit effects now appear on the target's surface and start smaller, making hits easier to see.
+- Magic sounds now fade naturally with distance from where the spell was used.
+- Moved the Kururu Derby start and finish points to unobtrusive spots beside the road.
+- Kururu Trial Ride Ticket time now counts down only while riding. Your Kururu does not grow during ticket-only rides, while rides with a Kururu Whistle work as before.
+- The Lord Log and repeat-defeat EXP reduction now track each Lord by its actual name, counting Young Dragon and Dragon separately.
+- In very crowded areas, distant character shadows and detail are reduced and nameplates appear only nearby. Distant terrain and monster movement have also been lightened.
+
+Fixes
+- Fixed returning after a party battle arena story victory so you arrive on solid ground in front of the door on the same floor.
+- Fixed characters sometimes still appearing to lie down after being revived or returned.
+- Fixed quest completion messages showing "+0 Grim" when a quest awards no Grim.
+- Fixed Shadow Adventurers in Shadow Rockhill sometimes attacking a different target from the one they were aiming at.
+- Fixed Auto-Hunt Mode's Leveling and Balanced styles casting Arcane Ward while searching for enemies and repeatedly reselecting a stalled hunting area.
+- Fixed Auto-Hunt Mode jumping while waiting for animations, spellcasting, or zone movement, or when the command-confirm input also triggered a jump.
+
+Other
+- Reworked server networking and processing, along with Bond and monster updates, to reduce load in areas with many players or monsters.
+- Refined internal systems, processing, and checks for future updates and improved stability.
