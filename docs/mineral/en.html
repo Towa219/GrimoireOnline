@@ -1,0 +1,1528 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Mineral gathering preview for the main PC game">
+<title>Grimoire Online Mineral Album · Mineral gathering preview for the main PC game</title><style>
+:root{--paper:#f7f2e8;--paper2:#efe7d6;--ink:#252633;--dim:#6b6a75;--line:#d9cfb8;--green:#2f6b4f;--green2:#e3efe6;--gold:#b0801f;--gold2:#fbf1d8;--red:#a8382c;--red2:#fbe4e0;--blue:#2c5a8a;--blue2:#e2ecf7;--max:1100px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;overflow-x:hidden;background:var(--paper);color:var(--ink);font-family:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic",system-ui,sans-serif;font-size:16px;line-height:1.75}
+a{color:var(--blue)}img{max-width:100%;height:auto;display:block}
+.hero{max-width:100%;background:linear-gradient(135deg,#173447,#2c5a8a 55%,#2f6b4f);color:#fff;padding-block:36px 30px;padding-inline:16px}
+.hero .in{max-width:var(--max);margin:0 auto}
+.hero h1{font-family:"Shippori Mincho B1","Yu Mincho","Hiragino Mincho ProN",serif;font-size:clamp(28px,5vw,44px);margin:0 0 6px;letter-spacing:.04em;text-wrap:balance}
+.hero p{margin:0;color:#e2ecf7;font-size:15px;max-width:70ch}
+.hero .tag{display:inline-block;padding:3px 12px;border:1px solid #ffffff66;border-radius:999px;font-size:12px;letter-spacing:.12em;color:#fff;text-decoration:none}
+.hero-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+main{max-width:var(--max);margin:0 auto;padding:20px 16px 60px}
+section{margin-block:0 36px;scroll-margin-top:110px}
+h2{font-family:"Shippori Mincho B1","Yu Mincho","Hiragino Mincho ProN",serif;font-size:26px;margin:0 0 14px;padding-bottom:8px;border-bottom:3px double var(--gold);color:#1d3b2f;text-wrap:balance}
+h2 .n{font-family:inherit;font-size:14px;color:var(--dim);margin-left:10px;font-weight:400}
+p{margin:0 0 10px;max-width:70ch}ul{margin:0 0 10px;padding-left:1.4em}li{margin-bottom:4px}
+kbd{display:inline-block;padding:1px 7px;border:1px solid #bbb;border-bottom-width:3px;border-radius:5px;background:#fff;font-family:inherit;font-size:13px;white-space:nowrap}
+code{background:#fff;border:1px solid var(--line);padding:1px 5px;border-radius:4px;font-size:13px}
+.note{background:var(--gold2);border-left:5px solid var(--gold);padding:10px 14px;border-radius:0 8px 8px 0;margin:12px 0}
+.dim{color:var(--dim);font-size:12.5px;line-height:1.5}
+.bar{position:sticky;top:0;z-index:5;background:var(--paper2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:0 0 22px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:14px;box-shadow:0 2px 6px #0000000d}
+.bar label{display:flex;align-items:center;gap:6px;flex:1 1 220px;min-width:0;white-space:nowrap}
+.bar label.s{flex:0 1 auto}
+.bar input,.bar select{font:inherit;font-size:15px;padding:5px 8px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--ink);min-width:0;width:100%}
+.bar select{width:auto}
+.bar .jump{display:flex;flex-wrap:wrap;gap:6px;flex-basis:100%}
+.bar .jump a{font-size:13px;padding:2px 10px;border:1px solid var(--line);border-radius:999px;background:#fff;text-decoration:none;color:var(--ink);white-space:nowrap}
+.bar .jump a:hover{border-color:var(--green);color:var(--green)}
+.bar .cnt{color:var(--dim);font-size:13px;margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
+.fish{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.fish .pic{background:radial-gradient(ellipse at center,#fffaf0,var(--paper2));border-bottom:1px solid var(--line);aspect-ratio:480/211;display:flex;align-items:center;justify-content:center}
+.fish .pic img{width:100%;height:100%;object-fit:contain}
+.fish .fb{padding:10px 14px 12px}
+.fish h3{font-size:19px;margin:0;line-height:1.4;color:#1d3b2f}
+.fish h3 small{font-size:12px;color:var(--dim);font-weight:400;margin-left:6px}
+.tags{margin:4px 0 8px;display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:12px;padding:1px 9px;border-radius:999px;border:1px solid var(--line);white-space:nowrap}
+.rk{background:var(--green2);color:var(--green)}.rk.r3{background:var(--gold2);color:#7a5810}.rk.r4{background:var(--red2);color:var(--red)}
+.gr.g1{background:var(--blue2);color:var(--blue)}.gr.g2{background:#efe4f6;color:#6a3a8a}.gr.g3{background:var(--gold2);color:#7a5810;border-color:var(--gold)}
+.fish dl{margin:0;font-size:13.5px;line-height:1.55;display:grid;grid-template-columns:max-content 1fr;gap:3px 10px}
+.fish dt{color:var(--dim);white-space:nowrap}.fish dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.lore{font-size:13.5px;margin:10px 0 4px;color:#333}
+.rumor{font-size:12.5px;color:var(--dim);margin:0;line-height:1.55}.rumor b{font-weight:700;margin-right:4px}
+.empty{color:var(--dim);font-size:14px}
+.fish[hidden],section[hidden]{display:none}
+footer{max-width:var(--max);margin:0 auto;padding:20px 16px 40px;color:var(--dim);font-size:12.5px;border-top:1px solid var(--line)}
+@media (max-width:560px){.grid{grid-template-columns:1fr}.bar .cnt{margin-left:0}h2{font-size:23px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.fish .pic{position:relative;aspect-ratio:3/1.15}
+.pic svg{height:100%;width:100%}
+.pic b,.pic small{position:absolute;top:8px;font-size:12px;color:#525259}
+.pic b{left:12px;letter-spacing:.12em}.pic small{right:10px}
+.fish[data-price="0"] .pic small{color:#805619}
+.language{float:right;color:inherit;padding:6px 10px;border:1px solid;border-radius:6px}
+.fish dl{grid-template-columns:auto minmax(0,1fr)}.fish dd{overflow-wrap:anywhere}
+summary{cursor:pointer;color:var(--blue);font-weight:bold;padding:8px 0}
+table{width:100%;border-collapse:collapse;background:white;font-size:14px}
+th,td{text-align:left;padding:7px 10px;border:1px solid var(--line)}
+th{background:var(--green);color:white}td:last-child{width:55%}
+.bar button{font:inherit;cursor:pointer;border:1px solid var(--line);border-radius:6px;background:white;padding:6px 12px}
+.bar label.s{max-width:100%}.bar select{max-width:100%}
+.bar input,.bar select{font-size:16px}
+@media(max-width:760px){
+.bar{position:static}.bar label.s{flex:1 1 100%}.bar select{flex:1}
+table,tbody,tr,td{display:block}table{background:transparent}thead{display:none}
+tr{margin-bottom:10px;background:white;border:1px solid var(--line);border-radius:8px;padding:10px}
+td{border:0;padding:0}td:first-child{font-weight:bold;color:var(--green)}
+td:nth-child(2){font-size:14px;color:var(--dim)}td:last-child{width:auto;margin-top:6px;border-top:1px solid var(--line);padding-top:6px}}
+@media(max-width:560px){.bar label{flex-direction:column;align-items:stretch}.bar select{width:100%;flex:auto}}
+</style></head>
+<body><header class="hero"><div class="in">
+<a class="language" href="index.html">日本語</a>
+<span class="tag">Mineral gathering preview for the main PC game</span>
+<h1>Grimoire Online Mineral Album</h1><p>Pyrite in rock, gold in riverbeds and jadeite on the beach. Take a look at the stones planned for a future release.</p>
+</div></header><main>
+<section><h2>Where to look</h2>
+<p class="note">Gathering these stones is not yet available. These 100 stones are under consideration. The release date, selection and number of stones, locations, methods, tools, rarity, weights, records, prices, weekly limit, sets and bonuses may change.</p>
+<details><summary>Planned locations and tools</summary>
+<table><thead><tr><th>Location</th><th>Method</th><th>Stones</th></tr></thead>
+<tbody><tr><td>Deep Salt Cavern · Dungeon wall</td><td>Use an iron pickaxe</td><td>Rose Quartz, Citrine, Selenite, Lepidolite, Amethyst, Tourmaline, Labradorite, Aquamarine, Emerald, Rhodochrosite, Kyanite, Benitoite</td></tr><tr><td>Emel Coast · Beach</td><td>Pick up by hand</td><td>Chalcedony, Aragonite, Glauconite, Blue Lace Agate, Amber, Moonstone, Red Coral, Jadeite, Larimar</td></tr><tr><td>Leaden Salt Basin · Ground</td><td>Use an iron pickaxe</td><td>Halite, Gypsum, Barite, Borax, Desert Rose, Fire Opal, Black Opal, Iron Meteorite</td></tr><tr><td>Leaden Salt Basin · Rock</td><td>Use an iron pickaxe</td><td>Halite, Gypsum, Native Sulfur, Barite, Celestine, Cinnabar, Crocoite</td></tr><tr><td>Mistveil Jungle · River</td><td>Use a gold pan</td><td>Iron Sand, Flint, Rutile, Placer Gold, Zircon, Topaz, Scheelite, Placer Platinum</td></tr><tr><td>Morga Sporewood · Ground</td><td>Use an iron pickaxe</td><td>Agate, Jasper, Serpentine, Petrified Wood, Malachite, Olivine, Amber with an Insect, Moldavite</td></tr><tr><td>Morga Sporewood · Rock</td><td>Use an iron pickaxe</td><td>Jasper, Serpentine, Epidote, Malachite, Azurite, Obsidian, Olivine, Amazonite, Tanzanite</td></tr><tr><td>Rockhill Great Mine · Dungeon wall</td><td>Use an iron pickaxe</td><td>Galena, Sphalerite, Chalcopyrite, Cassiterite, Graphite, Molybdenite, Native Copper, Native Silver, Fluorite, Argentite, Native Gold, Diamond, White Marble, Porphyry, Black Marble</td></tr><tr><td>Salta Salt Flats · Ground</td><td>Use an iron pickaxe</td><td>Halite, Gypsum, Barite, Borax, Desert Rose, Fire Opal, Black Opal, Iron Meteorite</td></tr><tr><td>Salta Salt Flats · Rock</td><td>Use an iron pickaxe</td><td>Halite, Gypsum, Native Sulfur, Barite, Celestine, Cinnabar, Crocoite</td></tr><tr><td>Underground Mausoleum · Dungeon wall</td><td>Use an iron pickaxe</td><td>Onyx, Carnelian, Tiger&#x27;s Eye, Jet, Garnet, Lapis Lazuli, Stibnite, Spinel, Turquoise, Ruby, Sapphire, Alexandrite</td></tr><tr><td>Undiscovered land · Dungeon wall</td><td>Use an iron pickaxe</td><td>Onyx, Carnelian, Tiger&#x27;s Eye, Jet, Garnet, Lapis Lazuli, Stibnite, Spinel, Turquoise, Ruby, Sapphire, Rose Quartz, Citrine, Selenite, Lepidolite, Amethyst, Tourmaline, Labradorite, Aquamarine, Emerald, Rhodochrosite, Kyanite, Alexandrite, Benitoite</td></tr><tr><td>Verdan Highlands · Ground</td><td>Use an iron pickaxe</td><td>Agate, Jasper, Serpentine, Petrified Wood, Malachite, Olivine, Amber with an Insect, Moldavite</td></tr><tr><td>Verdan Highlands · Rock</td><td>Use an iron pickaxe</td><td>Jasper, Serpentine, Epidote, Malachite, Azurite, Obsidian, Olivine, Amazonite, Tanzanite</td></tr><tr><td>West Rockhill · Ground</td><td>Use an iron pickaxe</td><td>Quartz, Calcite, Magnetite, Hematite, Orthoclase, Muscovite, Biotite, Talc, Malachite, Stony-Iron Meteorite, Granite, Limestone, Sandstone, Pumice, Tuff</td></tr><tr><td>West Rockhill · Rock</td><td>Use an iron pickaxe</td><td>Quartz, Calcite, Magnetite, Hematite, Orthoclase, Muscovite, Biotite, Talc, Pyrite, Smoky Quartz, Quartz Cluster, Malachite, White Marble, Granite, Limestone, Sandstone, Basalt, Slate, Tuff, Porphyry</td></tr></tbody></table></details>
+<details><summary>Planned pouch, records and sales</summary>
+<p>Stones will go into the Mineral Pouch. The album will track the date and location of your first find, your total count and when and where you set each weight and quality record. Quality grades from lowest to highest are Common → Fine → Superb → Specimen grade.</p>
+<p>Planned prices are per stone, regardless of weight or quality. Only “Sell all surplus” gives a set bonus. For each complete set below, selling one of each of the three stones together adds 25% of their combined price, rounded down. The proposed weekly limit per character, including set bonuses, is 4,000 Grim. Selling stones will preserve your records. Proposed set bonuses are shown below.</p>
+<ul><li>Calcite + Magnetite + Hematite (+9 Grim)</li><li>Quartz + Smoky Quartz + Quartz Cluster (+20 Grim)</li><li>Rose Quartz + Citrine + Amethyst (+11 Grim)</li></ul></details></section>
+<h2>Find a stone <span class="n">100 stones</span></h2>
+<p class="dim">The crystals are color samples. See each description for shapes and patterns.</p>
+<form id="filters" class="bar" onsubmit="return false">
+<label>Search<input type="search" id="query" placeholder="Name, color or location"></label><label class="s">Location<select id="site"><option value="">All</option><option value="West Rockhill">West Rockhill</option><option value="Rock">Rock</option><option value="Ground">Ground</option><option value="Verdan Highlands">Verdan Highlands</option><option value="Morga Sporewood">Morga Sporewood</option><option value="Mistveil Jungle">Mistveil Jungle</option><option value="River">River</option><option value="Emel Coast">Emel Coast</option><option value="Beach">Beach</option><option value="Salta Salt Flats">Salta Salt Flats</option><option value="Leaden Salt Basin">Leaden Salt Basin</option><option value="Rockhill Great Mine">Rockhill Great Mine</option><option value="Dungeon wall">Dungeon wall</option><option value="Underground Mausoleum">Underground Mausoleum</option><option value="Undiscovered land">Undiscovered land</option><option value="Deep Salt Cavern">Deep Salt Cavern</option></select></label><label class="s">Rarity<select id="rank"><option value="">All</option><option value="1">Common</option><option value="2">Uncommon</option><option value="3">Rare</option><option value="4">Very rare</option></select></label><label class="s">Type<select id="kind"><option value="">All</option><option value="Mineral">Mineral</option><option value="Gem">Gem</option><option value="Organic origin">Organic origin</option><option value="Volcanic glass">Volcanic glass</option><option value="Mineral-grain aggregate">Mineral-grain aggregate</option><option value="Rock">Rock</option><option value="Mineraloid">Mineraloid</option><option value="Meteorite">Meteorite</option><option value="Natural glass">Natural glass</option></select></label><label class="s">Sort<select id="order"><option value="num">Album order</option><option value="kana">Name</option><option value="rank">Rarest first</option><option value="price">Highest price</option></select></label>
+<button type="button" id="clear">Reset</button><span class="cnt" role="status" id="count">100 / 100</span></form>
+<section class="grid" id="grid" aria-label="Grimoire Online Mineral Album">
+<article class="fish" data-num="1" data-kana="Quartz" data-site="West Rockhill|Rock|Ground" data-kind="Mineral" data-rank="1" data-price="8">
+<div class="pic" style="fill:#a6d9ee"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>001</b><small>Preview</small></div>
+<div class="fb"><h3>Quartz<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Mineral (silicate)</span></div>
+<dl><dt>Location</dt><dd>West Rockhill · Rock / West Rockhill · Ground</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>20–180 g</dd><dt>Price</dt><dd>8 Grim each</dd><dt>Mohs hardness</dt><dd>7</dd></dl><p class="lore">Clear to white hexagonal prisms with a glassy sheen.</p></div></article><article class="fish" data-num="2" data-kana="Calcite" data-site="West Rockhill|Rock|Ground" data-kind="Mineral" data-rank="1" data-price="10">
+<div class="pic" style="fill:#eac792"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>002</b><small>Preview</small></div>
+<div class="fb"><h3>Calcite<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Mineral (carbonate)</span></div>
+<dl><dt>Location</dt><dd>West Rockhill · Rock / West Rockhill · Ground</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>25–210 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>3</dd></dl><p class="lore">Colorless, white or pale yellow. Splits in three directions into rhombohedra and shows double refraction.</p></div></article><article class="fish" data-num="3" data-kana="Magnetite" data-site="West Rockhill|Rock|Ground" data-kind="Mineral" data-rank="1" data-price="14">
+<div class="pic" style="fill:#35465c"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>003</b><small>Preview</small></div>
+<div class="fb"><h3>Magnetite<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Mineral (oxide)</span></div>
+<dl><dt>Location</dt><dd>West Rockhill · Rock / West Rockhill · Ground</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>45–330 g</dd><dt>Price</dt><dd>14 Grim each</dd><dt>Mohs hardness</dt><dd>5.5–6.5</dd></dl><p class="lore">Iron-black octahedra with a strong magnetic pull.</p></div></article><article class="fish" data-num="4" data-kana="Hematite" data-site="West Rockhill|Rock|Ground" data-kind="Mineral" data-rank="1" data-price="14">
+<div class="pic" style="fill:#77636a"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>004</b><small>Preview</small></div>
+<div class="fb"><h3>Hematite<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Mineral (oxide)</span></div>
+<dl><dt>Location</dt><dd>West Rockhill · Rock / West Rockhill · Ground</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>40–300 g</dd><dt>Price</dt><dd>14 Grim each</dd><dt>Mohs hardness</dt><dd>5.5–6.5</dd></dl><p class="lore">Silvery gray to black plates or masses with a reddish brown streak.</p></div></article><article class="fish" data-num="5" data-kana="Orthoclase" data-site="West Rockhill|Rock|Ground" data-kind="Mineral" data-rank="1" data-price="10">
+<div class="pic" style="fill:#e6bbaa"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>005</b><small>Preview</small></div>
+<div class="fb"><h3>Orthoclase<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Mineral (silicate)</span></div>
+<dl><dt>Location</dt><dd>West Rockhill · Rock / West Rockhill · Ground</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>25–240 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>6</dd></dl><p class="lore">Milky or pale pink with two perpendicular cleavages.</p></div></article><article class="fish" data-num="6" data-kana="Muscovite" data-site="West Rockhill|Rock|Ground" data-kind="Mineral" data-rank="1" data-price="10">
+<div class="pic" style="fill:#ced3da"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>006</b><small>Preview</small></div>
+<div class="fb"><h3>Muscovite<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Mineral (silicate)</span></div>
+<dl><dt>Location</dt><dd>West Rockhill · Rock / West Rockhill · Ground</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>25–240 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>2.5</dd></dl><p class="lore">Silvery, pearly plates that look hexagonal and split into paper-thin sheets.</p></div></article><article class="fish" data-num="7" data-kana="Biotite" data-site="West Rockhill|Rock|Ground" data-kind="Mineral" data-rank="1" data-price="10">
+<div class="pic" style="fill:#493b35"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>007</b><small>Preview</small></div>
+<div class="fb"><h3>Biotite<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Mineral (silicate)</span></div>
+<dl><dt>Location</dt><dd>West Rockhill · Rock / West Rockhill · Ground</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>25–240 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>3</dd></dl><p class="lore">Dark brown to black with elastic flakes.</p></div></article><article class="fish" data-num="8" data-kana="Talc" data-site="West Rockhill|Rock|Ground" data-kind="Mineral" data-rank="1" data-price="10">
+<div class="pic" style="fill:#b0cabe"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>008</b><small>Preview</small></div>
+<div class="fb"><h3>Talc<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Mineral (silicate)</span></div>
+<dl><dt>Location</dt><dd>West Rockhill · Rock / West Rockhill · Ground</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>25–240 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>1</dd></dl><p class="lore">Pale, smooth flakes soft enough to scratch with a fingernail.</p></div></article><article class="fish" data-num="9" data-kana="Pyrite" data-site="West Rockhill|Rock" data-kind="Mineral" data-rank="2" data-price="24">
+<div class="pic" style="fill:#dba339"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>009</b><small>Preview</small></div>
+<div class="fb"><h3>Pyrite<small></small></h3>
+<div class="tags"><span class="rk r2">★★ Uncommon</span>
+<span>Mineral (sulfide)</span></div>
+<dl><dt>Location</dt><dd>West Rockhill · Rock</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>30–260 g</dd><dt>Price</dt><dd>24 Grim each</dd><dt>Mohs hardness</dt><dd>6–6.5</dd></dl><p class="lore">Brassy cubes or dodecahedra with a greenish black streak.</p></div></article><article class="fish" data-num="10" data-kana="Smoky Quartz" data-site="West Rockhill|Rock" data-kind="Mineral|Gem" data-rank="2" data-price="24">
+<div class="pic" style="fill:#735344"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>010</b><small>Preview</small></div>
+<div class="fb"><h3>Smoky Quartz<small></small></h3>
+<div class="tags"><span class="rk r2">★★ Uncommon</span>
+<span>Mineral (silicate)</span><span>Gem</span></div>
+<dl><dt>Location</dt><dd>West Rockhill · Rock</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>12–160 g</dd><dt>Price</dt><dd>24 Grim each</dd><dt>Mohs hardness</dt><dd>7</dd></dl><p class="lore">Translucent brown to black quartz prisms.</p></div></article><article class="fish" data-num="11" data-kana="Quartz Cluster" data-site="West Rockhill|Rock" data-kind="Mineral" data-rank="3" data-price="48">
+<div class="pic" style="fill:#b9def1"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>011</b><small>Preview</small></div>
+<div class="fb"><h3>Quartz Cluster<small></small></h3>
+<div class="tags"><span class="rk r3">★★★ Rare</span>
+<span>Mineral (silicate)</span></div>
+<dl><dt>Location</dt><dd>West Rockhill · Rock</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>5–90 g</dd><dt>Price</dt><dd>48 Grim each</dd><dt>Mohs hardness</dt><dd>7</dd></dl><p class="lore">Clear six-sided quartz prisms growing together on rock.</p></div></article><article class="fish" data-num="12" data-kana="Agate" data-site="Verdan Highlands|Ground|Morga Sporewood" data-kind="Mineral|Gem" data-rank="1" data-price="10">
+<div class="pic" style="fill:#c57959"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>012</b><small>Preview</small></div>
+<div class="fb"><h3>Agate<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Mineral (silicate)</span><span>Gem</span></div>
+<dl><dt>Location</dt><dd>Verdan Highlands · Ground / Morga Sporewood · Ground</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>25–240 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>7</dd></dl><p class="lore">Fine quartz with concentric or parallel bands.</p></div></article><article class="fish" data-num="13" data-kana="Jasper" data-site="Verdan Highlands|Rock|Ground|Morga Sporewood" data-kind="Mineral|Gem" data-rank="1" data-price="10">
+<div class="pic" style="fill:#b14732"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>013</b><small>Preview</small></div>
+<div class="fb"><h3>Jasper<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Mineral (silicate)</span><span>Gem</span></div>
+<dl><dt>Location</dt><dd>Verdan Highlands · Rock / Verdan Highlands · Ground / Morga Sporewood · Rock / Morga Sporewood · Ground</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>25–240 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>7</dd></dl><p class="lore">Dense opaque quartz in red, yellow or green.</p></div></article><article class="fish" data-num="14" data-kana="Serpentine" data-site="Verdan Highlands|Rock|Ground|Morga Sporewood" data-kind="Mineral" data-rank="1" data-price="10">
+<div class="pic" style="fill:#619249"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>014</b><small>Preview</small></div>
+<div class="fb"><h3>Serpentine<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Mineral (silicate)</span></div>
+<dl><dt>Location</dt><dd>Verdan Highlands · Rock / Verdan Highlands · Ground / Morga Sporewood · Rock / Morga Sporewood · Ground</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>25–240 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>4</dd></dl><p class="lore">Waxy green masses or leafy layers.</p></div></article><article class="fish" data-num="15" data-kana="Petrified Wood" data-site="Verdan Highlands|Ground|Morga Sporewood" data-kind="Organic origin" data-rank="1" data-price="10">
+<div class="pic" style="fill:#996035"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>015</b><small>Preview</small></div>
+<div class="fb"><h3>Petrified Wood<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Organic origin (petrified fossil)</span></div>
+<dl><dt>Location</dt><dd>Verdan Highlands · Ground / Morga Sporewood · Ground</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>25–240 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>7</dd></dl><p class="lore">Ancient wood replaced by silica, preserving its rings.</p></div></article><article class="fish" data-num="16" data-kana="Epidote" data-site="Verdan Highlands|Rock|Morga Sporewood" data-kind="Mineral" data-rank="1" data-price="10">
+<div class="pic" style="fill:#83952f"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>016</b><small>Preview</small></div>
+<div class="fb"><h3>Epidote<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Mineral (silicate)</span></div>
+<dl><dt>Location</dt><dd>Verdan Highlands · Rock / Morga Sporewood · Rock</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>25–240 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>6.5</dd></dl><p class="lore">Green prisms with fine lengthwise grooves.</p></div></article><article class="fish" data-num="17" data-kana="Malachite" data-site="West Rockhill|Rock|Ground|Verdan Highlands|Morga Sporewood" data-kind="Mineral" data-rank="2" data-price="36">
+<div class="pic" style="fill:#15895d"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>017</b><small>Preview</small></div>
+<div class="fb"><h3>Malachite<small></small></h3>
+<div class="tags"><span class="rk r2">★★ Uncommon</span>
+<span>Mineral (carbonate)</span></div>
+<dl><dt>Location</dt><dd>West Rockhill · Rock / West Rockhill · Ground / Verdan Highlands · Rock / Verdan Highlands · Ground / Morga Sporewood · Rock / Morga Sporewood · Ground</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>15–140 g</dd><dt>Price</dt><dd>36 Grim each</dd><dt>Mohs hardness</dt><dd>3.5–4</dd></dl><p class="lore">Bands of light and dark green form rounded clusters or kidney shapes.</p></div></article><article class="fish" data-num="18" data-kana="Azurite" data-site="Verdan Highlands|Rock|Morga Sporewood" data-kind="Mineral" data-rank="2" data-price="24">
+<div class="pic" style="fill:#2448ae"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>018</b><small>Preview</small></div>
+<div class="fb"><h3>Azurite<small></small></h3>
+<div class="tags"><span class="rk r2">★★ Uncommon</span>
+<span>Mineral (carbonate)</span></div>
+<dl><dt>Location</dt><dd>Verdan Highlands · Rock / Morga Sporewood · Rock</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>12–160 g</dd><dt>Price</dt><dd>24 Grim each</dd><dt>Mohs hardness</dt><dd>4</dd></dl><p class="lore">Deep blue crystals often found with malachite.</p></div></article><article class="fish" data-num="19" data-kana="Obsidian" data-site="Verdan Highlands|Rock|Morga Sporewood" data-kind="Volcanic glass" data-rank="2" data-price="24">
+<div class="pic" style="fill:#272836"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>019</b><small>Preview</small></div>
+<div class="fb"><h3>Obsidian<small></small></h3>
+<div class="tags"><span class="rk r2">★★ Uncommon</span>
+<span>Volcanic glass</span></div>
+<dl><dt>Location</dt><dd>Verdan Highlands · Rock / Morga Sporewood · Rock</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>12–160 g</dd><dt>Price</dt><dd>24 Grim each</dd><dt>Mohs hardness</dt><dd>5.5</dd></dl><p class="lore">Dark volcanic glass with sharp shell-like fractures.</p></div></article><article class="fish" data-num="20" data-kana="Olivine" data-site="Verdan Highlands|Rock|Ground|Morga Sporewood" data-kind="Mineral|Gem" data-rank="2" data-price="24">
+<div class="pic" style="fill:#a7ba39"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>020</b><small>Preview</small></div>
+<div class="fb"><h3>Olivine<small></small></h3>
+<div class="tags"><span class="rk r2">★★ Uncommon</span>
+<span>Mineral (silicate)</span><span>Gem</span></div>
+<dl><dt>Location</dt><dd>Verdan Highlands · Rock / Verdan Highlands · Ground / Morga Sporewood · Rock / Morga Sporewood · Ground</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>12–160 g</dd><dt>Price</dt><dd>24 Grim each</dd><dt>Mohs hardness</dt><dd>7</dd></dl><p class="lore">Clear olive grains or short prisms.</p></div></article><article class="fish" data-num="21" data-kana="Amazonite" data-site="Verdan Highlands|Rock|Morga Sporewood" data-kind="Mineral|Gem" data-rank="2" data-price="24">
+<div class="pic" style="fill:#54bfb8"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>021</b><small>Preview</small></div>
+<div class="fb"><h3>Amazonite<small></small></h3>
+<div class="tags"><span class="rk r2">★★ Uncommon</span>
+<span>Mineral (silicate)</span><span>Gem</span></div>
+<dl><dt>Location</dt><dd>Verdan Highlands · Rock / Morga Sporewood · Rock</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>12–160 g</dd><dt>Price</dt><dd>24 Grim each</dd><dt>Mohs hardness</dt><dd>6</dd></dl><p class="lore">Sky-blue feldspar sometimes crossed by white lines.</p></div></article><article class="fish" data-num="22" data-kana="Amber with an Insect" data-site="Verdan Highlands|Ground|Morga Sporewood" data-kind="Organic origin|Gem" data-rank="3" data-price="48">
+<div class="pic" style="fill:#e69420"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>022</b><small>Preview</small></div>
+<div class="fb"><h3>Amber with an Insect<small></small></h3>
+<div class="tags"><span class="rk r3">★★★ Rare</span>
+<span>Organic origin</span><span>Gem</span></div>
+<dl><dt>Location</dt><dd>Verdan Highlands · Ground / Morga Sporewood · Ground</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>5–90 g</dd><dt>Price</dt><dd>48 Grim each</dd><dt>Mohs hardness</dt><dd>2–2.5</dd></dl><p class="lore">Honey-colored fossil resin enclosing insects or leaves.</p></div></article><article class="fish" data-num="23" data-kana="Iron Sand" data-site="Mistveil Jungle|River" data-kind="Mineral-grain aggregate" data-rank="1" data-price="10">
+<div class="pic" style="fill:#42434a"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>023</b><small>Preview</small></div>
+<div class="fb"><h3>Iron Sand<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Mineral-grain aggregate (mainly oxides)</span></div>
+<dl><dt>Location</dt><dd>Mistveil Jungle · River</dd><dt>Method</dt><dd>Use a gold pan</dd><dt>Weight</dt><dd>3–45 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>about 5.5–6.5</dd></dl><p class="lore">Magnetic black grains rich in magnetite.</p></div></article><article class="fish" data-num="24" data-kana="Flint" data-site="Mistveil Jungle|River" data-kind="Rock" data-rank="1" data-price="10">
+<div class="pic" style="fill:#534d48"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>024</b><small>Preview</small></div>
+<div class="fb"><h3>Flint<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Rock</span></div>
+<dl><dt>Location</dt><dd>Mistveil Jungle · River</dd><dt>Method</dt><dd>Use a gold pan</dd><dt>Weight</dt><dd>20–170 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>7</dd></dl><p class="lore">Dense dark gray or brown nodules.</p></div></article><article class="fish" data-num="25" data-kana="Rutile" data-site="Mistveil Jungle|River" data-kind="Mineral" data-rank="1" data-price="10">
+<div class="pic" style="fill:#984523"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>025</b><small>Preview</small></div>
+<div class="fb"><h3>Rutile<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Mineral (oxide)</span></div>
+<dl><dt>Location</dt><dd>Mistveil Jungle · River</dd><dt>Method</dt><dd>Use a gold pan</dd><dt>Weight</dt><dd>5–70 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>6–6.5</dd></dl><p class="lore">Glossy reddish to golden brown needles.</p></div></article><article class="fish" data-num="26" data-kana="Placer Gold" data-site="Mistveil Jungle|River" data-kind="Mineral" data-rank="2" data-price="24">
+<div class="pic" style="fill:#eeb42b"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>026</b><small>Preview</small></div>
+<div class="fb"><h3>Placer Gold<small></small></h3>
+<div class="tags"><span class="rk r2">★★ Uncommon</span>
+<span>Mineral (native element)</span></div>
+<dl><dt>Location</dt><dd>Mistveil Jungle · River</dd><dt>Method</dt><dd>Use a gold pan</dd><dt>Weight</dt><dd>1–6 g</dd><dt>Price</dt><dd>24 Grim each</dd><dt>Mohs hardness</dt><dd>2.5–3</dd></dl><p class="lore">Heavy golden flakes and grains.</p></div></article><article class="fish" data-num="27" data-kana="Zircon" data-site="Mistveil Jungle|River" data-kind="Mineral|Gem" data-rank="2" data-price="24">
+<div class="pic" style="fill:#93bcec"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>027</b><small>Preview</small></div>
+<div class="fb"><h3>Zircon<small></small></h3>
+<div class="tags"><span class="rk r2">★★ Uncommon</span>
+<span>Mineral (silicate)</span><span>Gem</span></div>
+<dl><dt>Location</dt><dd>Mistveil Jungle · River</dd><dt>Method</dt><dd>Use a gold pan</dd><dt>Weight</dt><dd>3–50 g</dd><dt>Price</dt><dd>24 Grim each</dd><dt>Mohs hardness</dt><dd>7.5</dd></dl><p class="lore">Bright double pyramids in many colors.</p></div></article><article class="fish" data-num="28" data-kana="Topaz" data-site="Mistveil Jungle|River" data-kind="Mineral|Gem" data-rank="2" data-price="24">
+<div class="pic" style="fill:#efb632"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>028</b><small>Preview</small></div>
+<div class="fb"><h3>Topaz<small></small></h3>
+<div class="tags"><span class="rk r2">★★ Uncommon</span>
+<span>Mineral (silicate)</span><span>Gem</span></div>
+<dl><dt>Location</dt><dd>Mistveil Jungle · River</dd><dt>Method</dt><dd>Use a gold pan</dd><dt>Weight</dt><dd>5–75 g</dd><dt>Price</dt><dd>24 Grim each</dd><dt>Mohs hardness</dt><dd>8</dd></dl><p class="lore">Prisms with flat basal cleavage.</p></div></article><article class="fish" data-num="29" data-kana="Scheelite" data-site="Mistveil Jungle|River" data-kind="Mineral" data-rank="2" data-price="24">
+<div class="pic" style="fill:#f8cd85"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>029</b><small>Preview</small></div>
+<div class="fb"><h3>Scheelite<small></small></h3>
+<div class="tags"><span class="rk r2">★★ Uncommon</span>
+<span>Mineral (tungstate)</span></div>
+<dl><dt>Location</dt><dd>Mistveil Jungle · River</dd><dt>Method</dt><dd>Use a gold pan</dd><dt>Weight</dt><dd>8–95 g</dd><dt>Price</dt><dd>24 Grim each</dd><dt>Mohs hardness</dt><dd>4.5–5</dd></dl><p class="lore">Pale double pyramids, sometimes blue under UV.</p></div></article><article class="fish" data-num="30" data-kana="Placer Platinum" data-site="Mistveil Jungle|River" data-kind="Mineral" data-rank="3" data-price="48">
+<div class="pic" style="fill:#afb5bc"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>030</b><small>Preview</small></div>
+<div class="fb"><h3>Placer Platinum<small></small></h3>
+<div class="tags"><span class="rk r3">★★★ Rare</span>
+<span>Mineral (native element)</span></div>
+<dl><dt>Location</dt><dd>Mistveil Jungle · River</dd><dt>Method</dt><dd>Use a gold pan</dd><dt>Weight</dt><dd>1–8 g</dd><dt>Price</dt><dd>48 Grim each</dd><dt>Mohs hardness</dt><dd>4.5</dd></dl><p class="lore">Very heavy silver-gray grains.</p></div></article><article class="fish" data-num="31" data-kana="Chalcedony" data-site="Emel Coast|Beach" data-kind="Mineral|Gem" data-rank="1" data-price="10">
+<div class="pic" style="fill:#b1cee0"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>031</b><small>Preview</small></div>
+<div class="fb"><h3>Chalcedony<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Mineral (silicate)</span><span>Gem</span></div>
+<dl><dt>Location</dt><dd>Emel Coast · Beach</dd><dt>Method</dt><dd>Pick up by hand</dd><dt>Weight</dt><dd>15–150 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>7</dd></dl><p class="lore">Translucent waxy masses of tiny crystals.</p></div></article><article class="fish" data-num="32" data-kana="Aragonite" data-site="Emel Coast|Beach" data-kind="Mineral" data-rank="1" data-price="10">
+<div class="pic" style="fill:#f4d9bd"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>032</b><small>Preview</small></div>
+<div class="fb"><h3>Aragonite<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Mineral (carbonate)</span></div>
+<dl><dt>Location</dt><dd>Emel Coast · Beach</dd><dt>Method</dt><dd>Pick up by hand</dd><dt>Weight</dt><dd>10–90 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>3.5–4</dd></dl><p class="lore">White to pale orange needles or twins that look like hexagonal prisms. Same composition as calcite, different crystal structure.</p></div></article><article class="fish" data-num="33" data-kana="Glauconite" data-site="Emel Coast|Beach" data-kind="Mineral" data-rank="1" data-price="10">
+<div class="pic" style="fill:#477451"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>033</b><small>Preview</small></div>
+<div class="fb"><h3>Glauconite<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Mineral (silicate)</span></div>
+<dl><dt>Location</dt><dd>Emel Coast · Beach</dd><dt>Method</dt><dd>Pick up by hand</dd><dt>Weight</dt><dd>5–65 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>2</dd></dl><p class="lore">Soft clusters of dull green grains.</p></div></article><article class="fish" data-num="34" data-kana="Blue Lace Agate" data-site="Emel Coast|Beach" data-kind="Mineral|Gem" data-rank="1" data-price="10">
+<div class="pic" style="fill:#83bde7"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>034</b><small>Preview</small></div>
+<div class="fb"><h3>Blue Lace Agate<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Mineral (silicate)</span><span>Gem</span></div>
+<dl><dt>Location</dt><dd>Emel Coast · Beach</dd><dt>Method</dt><dd>Pick up by hand</dd><dt>Weight</dt><dd>10–125 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>7</dd></dl><p class="lore">Delicate bands of sky blue and white.</p></div></article><article class="fish" data-num="35" data-kana="Amber" data-site="Emel Coast|Beach" data-kind="Organic origin|Gem" data-rank="2" data-price="24">
+<div class="pic" style="fill:#e09727"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>035</b><small>Preview</small></div>
+<div class="fb"><h3>Amber<small></small></h3>
+<div class="tags"><span class="rk r2">★★ Uncommon</span>
+<span>Organic origin</span><span>Gem</span></div>
+<dl><dt>Location</dt><dd>Emel Coast · Beach</dd><dt>Method</dt><dd>Pick up by hand</dd><dt>Weight</dt><dd>2–45 g</dd><dt>Price</dt><dd>24 Grim each</dd><dt>Mohs hardness</dt><dd>2–2.5</dd></dl><p class="lore">Light fossil resin that charges when rubbed.</p></div></article><article class="fish" data-num="36" data-kana="Moonstone" data-site="Emel Coast|Beach" data-kind="Mineral|Gem" data-rank="2" data-price="24">
+<div class="pic" style="fill:#b4c5ef"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>036</b><small>Preview</small></div>
+<div class="fb"><h3>Moonstone<small></small></h3>
+<div class="tags"><span class="rk r2">★★ Uncommon</span>
+<span>Mineral (silicate)</span><span>Gem</span></div>
+<dl><dt>Location</dt><dd>Emel Coast · Beach</dd><dt>Method</dt><dd>Pick up by hand</dd><dt>Weight</dt><dd>12–95 g</dd><dt>Price</dt><dd>24 Grim each</dd><dt>Mohs hardness</dt><dd>6–6.5</dd></dl><p class="lore">Milky feldspar with a floating blue sheen.</p></div></article><article class="fish" data-num="37" data-kana="Red Coral" data-site="Emel Coast|Beach" data-kind="Organic origin|Gem" data-rank="2" data-price="24">
+<div class="pic" style="fill:#e45141"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>037</b><small>Preview</small></div>
+<div class="fb"><h3>Red Coral<small></small></h3>
+<div class="tags"><span class="rk r2">★★ Uncommon</span>
+<span>Organic origin</span><span>Gem</span></div>
+<dl><dt>Location</dt><dd>Emel Coast · Beach</dd><dt>Method</dt><dd>Pick up by hand</dd><dt>Weight</dt><dd>3–65 g</dd><dt>Price</dt><dd>24 Grim each</dd><dt>Mohs hardness</dt><dd>3.5</dd></dl><p class="lore">Fine red branches of calcium carbonate.</p></div></article><article class="fish" data-num="38" data-kana="Jadeite" data-site="Emel Coast|Beach" data-kind="Mineral|Gem" data-rank="3" data-price="48">
+<div class="pic" style="fill:#58ac81"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>038</b><small>Preview</small></div>
+<div class="fb"><h3>Jadeite<small></small></h3>
+<div class="tags"><span class="rk r3">★★★ Rare</span>
+<span>Mineral (silicate)</span><span>Gem</span></div>
+<dl><dt>Location</dt><dd>Emel Coast · Beach</dd><dt>Method</dt><dd>Pick up by hand</dd><dt>Weight</dt><dd>25–240 g</dd><dt>Price</dt><dd>48 Grim each</dd><dt>Mohs hardness</dt><dd>6.5–7</dd></dl><p class="lore">Tough interlocking white or green crystals.</p></div></article><article class="fish" data-num="39" data-kana="Larimar" data-site="Emel Coast|Beach" data-kind="Mineral|Gem" data-rank="3" data-price="48">
+<div class="pic" style="fill:#53bbdd"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>039</b><small>Preview</small></div>
+<div class="fb"><h3>Larimar<small></small></h3>
+<div class="tags"><span class="rk r3">★★★ Rare</span>
+<span>Mineral (silicate)</span><span>Gem</span></div>
+<dl><dt>Location</dt><dd>Emel Coast · Beach</dd><dt>Method</dt><dd>Pick up by hand</dd><dt>Weight</dt><dd>10–120 g</dd><dt>Price</dt><dd>48 Grim each</dd><dt>Mohs hardness</dt><dd>4.5–5</dd></dl><p class="lore">Blue pectolite with white waves.</p></div></article><article class="fish" data-num="40" data-kana="Halite" data-site="Salta Salt Flats|Rock|Ground|Leaden Salt Basin" data-kind="Mineral" data-rank="1" data-price="10">
+<div class="pic" style="fill:#efc6c4"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>040</b><small>Preview</small></div>
+<div class="fb"><h3>Halite<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Mineral (halide)</span></div>
+<dl><dt>Location</dt><dd>Salta Salt Flats · Rock / Salta Salt Flats · Ground / Leaden Salt Basin · Rock / Leaden Salt Basin · Ground</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>25–240 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>2.5</dd></dl><p class="lore">Clear to pink cubes with three perpendicular cleavages.</p></div></article><article class="fish" data-num="41" data-kana="Gypsum" data-site="Salta Salt Flats|Rock|Ground|Leaden Salt Basin" data-kind="Mineral" data-rank="1" data-price="10">
+<div class="pic" style="fill:#dedee0"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>041</b><small>Preview</small></div>
+<div class="fb"><h3>Gypsum<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Mineral (sulfate)</span></div>
+<dl><dt>Location</dt><dd>Salta Salt Flats · Rock / Salta Salt Flats · Ground / Leaden Salt Basin · Rock / Leaden Salt Basin · Ground</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>25–240 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>2</dd></dl><p class="lore">Soft white plates or fibers.</p></div></article><article class="fish" data-num="42" data-kana="Native Sulfur" data-site="Salta Salt Flats|Rock|Leaden Salt Basin" data-kind="Mineral" data-rank="1" data-price="10">
+<div class="pic" style="fill:#ebd737"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>042</b><small>Preview</small></div>
+<div class="fb"><h3>Native Sulfur<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Mineral (native element)</span></div>
+<dl><dt>Location</dt><dd>Salta Salt Flats · Rock / Leaden Salt Basin · Rock</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>25–240 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>2</dd></dl><p class="lore">Bright yellow brittle crystals.</p></div></article><article class="fish" data-num="43" data-kana="Barite" data-site="Salta Salt Flats|Rock|Ground|Leaden Salt Basin" data-kind="Mineral" data-rank="1" data-price="10">
+<div class="pic" style="fill:#bdcfee"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>043</b><small>Preview</small></div>
+<div class="fb"><h3>Barite<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Mineral (sulfate)</span></div>
+<dl><dt>Location</dt><dd>Salta Salt Flats · Rock / Salta Salt Flats · Ground / Leaden Salt Basin · Rock / Leaden Salt Basin · Ground</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>25–240 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>3.5</dd></dl><p class="lore">Unusually heavy white or pale blue plates.</p></div></article><article class="fish" data-num="44" data-kana="Borax" data-site="Salta Salt Flats|Ground|Leaden Salt Basin" data-kind="Mineral" data-rank="1" data-price="10">
+<div class="pic" style="fill:#c8d9eb"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>044</b><small>Preview</small></div>
+<div class="fb"><h3>Borax<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Mineral (borate)</span></div>
+<dl><dt>Location</dt><dd>Salta Salt Flats · Ground / Leaden Salt Basin · Ground</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>25–240 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>2.5</dd></dl><p class="lore">Short clear prisms turning powdery in dry air.</p></div></article><article class="fish" data-num="45" data-kana="Desert Rose" data-site="Salta Salt Flats|Ground|Leaden Salt Basin" data-kind="Mineral" data-rank="2" data-price="24">
+<div class="pic" style="fill:#c79868"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>045</b><small>Preview</small></div>
+<div class="fb"><h3>Desert Rose<small></small></h3>
+<div class="tags"><span class="rk r2">★★ Uncommon</span>
+<span>Mineral (sulfate)</span></div>
+<dl><dt>Location</dt><dd>Salta Salt Flats · Ground / Leaden Salt Basin · Ground</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>12–160 g</dd><dt>Price</dt><dd>24 Grim each</dd><dt>Mohs hardness</dt><dd>2</dd></dl><p class="lore">Sand-colored blades layered like rose petals.</p></div></article><article class="fish" data-num="46" data-kana="Celestine" data-site="Salta Salt Flats|Rock|Leaden Salt Basin" data-kind="Mineral" data-rank="2" data-price="24">
+<div class="pic" style="fill:#99c4eb"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>046</b><small>Preview</small></div>
+<div class="fb"><h3>Celestine<small></small></h3>
+<div class="tags"><span class="rk r2">★★ Uncommon</span>
+<span>Mineral (sulfate)</span></div>
+<dl><dt>Location</dt><dd>Salta Salt Flats · Rock / Leaden Salt Basin · Rock</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>12–160 g</dd><dt>Price</dt><dd>24 Grim each</dd><dt>Mohs hardness</dt><dd>3.5</dd></dl><p class="lore">Delicate pale blue prisms and plates.</p></div></article><article class="fish" data-num="47" data-kana="Cinnabar" data-site="Salta Salt Flats|Rock|Leaden Salt Basin" data-kind="Mineral" data-rank="2" data-price="24">
+<div class="pic" style="fill:#d33d20"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>047</b><small>Preview</small></div>
+<div class="fb"><h3>Cinnabar<small></small></h3>
+<div class="tags"><span class="rk r2">★★ Uncommon</span>
+<span>Mineral (sulfide)</span></div>
+<dl><dt>Location</dt><dd>Salta Salt Flats · Rock / Leaden Salt Basin · Rock</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>12–160 g</dd><dt>Price</dt><dd>24 Grim each</dd><dt>Mohs hardness</dt><dd>2.5</dd></dl><p class="lore">Heavy scarlet crystals containing mercury.</p></div></article><article class="fish" data-num="48" data-kana="Fire Opal" data-site="Salta Salt Flats|Ground|Leaden Salt Basin" data-kind="Mineraloid|Gem" data-rank="3" data-price="48">
+<div class="pic" style="fill:#f68121"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>048</b><small>Preview</small></div>
+<div class="fb"><h3>Fire Opal<small></small></h3>
+<div class="tags"><span class="rk r3">★★★ Rare</span>
+<span>Mineraloid</span><span>Gem</span></div>
+<dl><dt>Location</dt><dd>Salta Salt Flats · Ground / Leaden Salt Basin · Ground</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>5–90 g</dd><dt>Price</dt><dd>48 Grim each</dd><dt>Mohs hardness</dt><dd>6</dd></dl><p class="lore">Orange to red translucent hydrated amorphous silica, sometimes showing play-of-color.</p></div></article><article class="fish" data-num="49" data-kana="Crocoite" data-site="Salta Salt Flats|Rock|Leaden Salt Basin" data-kind="Mineral" data-rank="3" data-price="48">
+<div class="pic" style="fill:#e5541e"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>049</b><small>Preview</small></div>
+<div class="fb"><h3>Crocoite<small></small></h3>
+<div class="tags"><span class="rk r3">★★★ Rare</span>
+<span>Mineral (chromate)</span></div>
+<dl><dt>Location</dt><dd>Salta Salt Flats · Rock / Leaden Salt Basin · Rock</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>5–90 g</dd><dt>Price</dt><dd>48 Grim each</dd><dt>Mohs hardness</dt><dd>3</dd></dl><p class="lore">Brittle orange-red needles containing lead and chromium.</p></div></article><article class="fish" data-num="50" data-kana="Galena" data-site="Rockhill Great Mine|Dungeon wall" data-kind="Mineral" data-rank="1" data-price="10">
+<div class="pic" style="fill:#7e8593"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>050</b><small>Preview</small></div>
+<div class="fb"><h3>Galena<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Mineral (sulfide)</span></div>
+<dl><dt>Location</dt><dd>Rockhill Great Mine · Dungeon wall</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>10–180 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>2.5</dd></dl><p class="lore">Silver-gray with cubic cleavage.</p></div></article><article class="fish" data-num="51" data-kana="Sphalerite" data-site="Rockhill Great Mine|Dungeon wall" data-kind="Mineral" data-rank="1" data-price="10">
+<div class="pic" style="fill:#855132"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>051</b><small>Preview</small></div>
+<div class="fb"><h3>Sphalerite<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Mineral (sulfide)</span></div>
+<dl><dt>Location</dt><dd>Rockhill Great Mine · Dungeon wall</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>10–180 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>3.5–4</dd></dl><p class="lore">Brown to black or yellow, with six cleavage directions.</p></div></article><article class="fish" data-num="52" data-kana="Chalcopyrite" data-site="Rockhill Great Mine|Dungeon wall" data-kind="Mineral" data-rank="1" data-price="10">
+<div class="pic" style="fill:#dcb335"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>052</b><small>Preview</small></div>
+<div class="fb"><h3>Chalcopyrite<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Mineral (sulfide)</span></div>
+<dl><dt>Location</dt><dd>Rockhill Great Mine · Dungeon wall</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>10–180 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>3.5–4</dd></dl><p class="lore">Brass-yellow masses or tetrahedron-like crystals that tarnish to iridescent colors.</p></div></article><article class="fish" data-num="53" data-kana="Cassiterite" data-site="Rockhill Great Mine|Dungeon wall" data-kind="Mineral" data-rank="1" data-price="10">
+<div class="pic" style="fill:#5a372e"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>053</b><small>Preview</small></div>
+<div class="fb"><h3>Cassiterite<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Mineral (oxide)</span></div>
+<dl><dt>Location</dt><dd>Rockhill Great Mine · Dungeon wall</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>10–180 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>6.5</dd></dl><p class="lore">Dark short prisms, often twinned.</p></div></article><article class="fish" data-num="54" data-kana="Graphite" data-site="Rockhill Great Mine|Dungeon wall" data-kind="Mineral" data-rank="1" data-price="10">
+<div class="pic" style="fill:#454958"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>054</b><small>Preview</small></div>
+<div class="fb"><h3>Graphite<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Mineral (native element)</span></div>
+<dl><dt>Location</dt><dd>Rockhill Great Mine · Dungeon wall</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>10–180 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>1.5</dd></dl><p class="lore">Dark hexagonal flakes that leave a mark.</p></div></article><article class="fish" data-num="55" data-kana="Molybdenite" data-site="Rockhill Great Mine|Dungeon wall" data-kind="Mineral" data-rank="1" data-price="10">
+<div class="pic" style="fill:#747c89"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>055</b><small>Preview</small></div>
+<div class="fb"><h3>Molybdenite<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Mineral (sulfide)</span></div>
+<dl><dt>Location</dt><dd>Rockhill Great Mine · Dungeon wall</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>10–180 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>1–1.5</dd></dl><p class="lore">Lead-gray plates with a greasy feel.</p></div></article><article class="fish" data-num="56" data-kana="Native Copper" data-site="Rockhill Great Mine|Dungeon wall" data-kind="Mineral" data-rank="2" data-price="24">
+<div class="pic" style="fill:#bf6440"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>056</b><small>Preview</small></div>
+<div class="fb"><h3>Native Copper<small></small></h3>
+<div class="tags"><span class="rk r2">★★ Uncommon</span>
+<span>Mineral (native element)</span></div>
+<dl><dt>Location</dt><dd>Rockhill Great Mine · Dungeon wall</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>10–180 g</dd><dt>Price</dt><dd>24 Grim each</dd><dt>Mohs hardness</dt><dd>2.5–3</dd></dl><p class="lore">Ductile copper-red branching masses.</p></div></article><article class="fish" data-num="57" data-kana="Native Silver" data-site="Rockhill Great Mine|Dungeon wall" data-kind="Mineral" data-rank="2" data-price="24">
+<div class="pic" style="fill:#ccd2db"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>057</b><small>Preview</small></div>
+<div class="fb"><h3>Native Silver<small></small></h3>
+<div class="tags"><span class="rk r2">★★ Uncommon</span>
+<span>Mineral (native element)</span></div>
+<dl><dt>Location</dt><dd>Rockhill Great Mine · Dungeon wall</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>10–180 g</dd><dt>Price</dt><dd>24 Grim each</dd><dt>Mohs hardness</dt><dd>2.5–3</dd></dl><p class="lore">Silvery wires that tarnish black.</p></div></article><article class="fish" data-num="58" data-kana="Fluorite" data-site="Rockhill Great Mine|Dungeon wall" data-kind="Mineral" data-rank="2" data-price="24">
+<div class="pic" style="fill:#9365c9"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>058</b><small>Preview</small></div>
+<div class="fb"><h3>Fluorite<small></small></h3>
+<div class="tags"><span class="rk r2">★★ Uncommon</span>
+<span>Mineral (halide)</span></div>
+<dl><dt>Location</dt><dd>Rockhill Great Mine · Dungeon wall</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>10–180 g</dd><dt>Price</dt><dd>24 Grim each</dd><dt>Mohs hardness</dt><dd>4</dd></dl><p class="lore">Cubes or octahedra, often fluorescent under UV.</p></div></article><article class="fish" data-num="59" data-kana="Argentite" data-site="Rockhill Great Mine|Dungeon wall" data-kind="Mineral" data-rank="2" data-price="24">
+<div class="pic" style="fill:#494956"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>059</b><small>Preview</small></div>
+<div class="fb"><h3>Argentite<small></small></h3>
+<div class="tags"><span class="rk r2">★★ Uncommon</span>
+<span>Mineral (sulfide)</span></div>
+<dl><dt>Location</dt><dd>Rockhill Great Mine · Dungeon wall</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>10–180 g</dd><dt>Price</dt><dd>24 Grim each</dd><dt>Mohs hardness</dt><dd>2–2.5</dd></dl><p class="lore">Lead-black with a metallic luster; it changes into acanthite as it cools.</p></div></article><article class="fish" data-num="60" data-kana="Native Gold" data-site="Rockhill Great Mine|Dungeon wall" data-kind="Mineral" data-rank="3" data-price="48">
+<div class="pic" style="fill:#f4bc26"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>060</b><small>Preview</small></div>
+<div class="fb"><h3>Native Gold<small></small></h3>
+<div class="tags"><span class="rk r3">★★★ Rare</span>
+<span>Mineral (native element)</span></div>
+<dl><dt>Location</dt><dd>Rockhill Great Mine · Dungeon wall</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>10–180 g</dd><dt>Price</dt><dd>48 Grim each</dd><dt>Mohs hardness</dt><dd>2.5–3</dd></dl><p class="lore">Untarnished golden leaves in quartz.</p></div></article><article class="fish" data-num="61" data-kana="Onyx" data-site="Underground Mausoleum|Dungeon wall|Undiscovered land" data-kind="Mineral|Gem" data-rank="1" data-price="10">
+<div class="pic" style="fill:#32323b"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>061</b><small>Preview</small></div>
+<div class="fb"><h3>Onyx<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Mineral (silicate)</span><span>Gem</span></div>
+<dl><dt>Location</dt><dd>Underground Mausoleum · Dungeon wall / Undiscovered land · Dungeon wall</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>25–240 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>7</dd></dl><p class="lore">Dense chalcedony with parallel bands or solid black color.</p></div></article><article class="fish" data-num="62" data-kana="Carnelian" data-site="Underground Mausoleum|Dungeon wall|Undiscovered land" data-kind="Mineral|Gem" data-rank="1" data-price="10">
+<div class="pic" style="fill:#c75228"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>062</b><small>Preview</small></div>
+<div class="fb"><h3>Carnelian<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Mineral (silicate)</span><span>Gem</span></div>
+<dl><dt>Location</dt><dd>Underground Mausoleum · Dungeon wall / Undiscovered land · Dungeon wall</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>25–240 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>7</dd></dl><p class="lore">Translucent orange to reddish brown chalcedony.</p></div></article><article class="fish" data-num="63" data-kana="Tiger&#x27;s Eye" data-site="Underground Mausoleum|Dungeon wall|Undiscovered land" data-kind="Mineral|Gem" data-rank="1" data-price="10">
+<div class="pic" style="fill:#ae7828"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>063</b><small>Preview</small></div>
+<div class="fb"><h3>Tiger&#x27;s Eye<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Mineral (silicate)</span><span>Gem</span></div>
+<dl><dt>Location</dt><dd>Underground Mausoleum · Dungeon wall / Undiscovered land · Dungeon wall</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>25–240 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>7</dd></dl><p class="lore">Fibrous structure gives this golden-brown quartz a silky sheen and a shifting band of light.</p></div></article><article class="fish" data-num="64" data-kana="Jet" data-site="Underground Mausoleum|Dungeon wall|Undiscovered land" data-kind="Organic origin|Gem" data-rank="1" data-price="10">
+<div class="pic" style="fill:#252431"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>064</b><small>Preview</small></div>
+<div class="fb"><h3>Jet<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Organic origin</span><span>Gem</span></div>
+<dl><dt>Location</dt><dd>Underground Mausoleum · Dungeon wall / Undiscovered land · Dungeon wall</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>25–240 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>3</dd></dl><p class="lore">Lightweight black fossil wood with a high polish.</p></div></article><article class="fish" data-num="65" data-kana="Garnet" data-site="Underground Mausoleum|Dungeon wall|Undiscovered land" data-kind="Mineral|Gem" data-rank="2" data-price="24">
+<div class="pic" style="fill:#992237"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>065</b><small>Preview</small></div>
+<div class="fb"><h3>Garnet<small></small></h3>
+<div class="tags"><span class="rk r2">★★ Uncommon</span>
+<span>Mineral (silicate)</span><span>Gem</span></div>
+<dl><dt>Location</dt><dd>Underground Mausoleum · Dungeon wall / Undiscovered land · Dungeon wall</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>12–160 g</dd><dt>Price</dt><dd>24 Grim each</dd><dt>Mohs hardness</dt><dd>7</dd></dl><p class="lore">Often dark red with many crystal faces.</p></div></article><article class="fish" data-num="66" data-kana="Lapis Lazuli" data-site="Underground Mausoleum|Dungeon wall|Undiscovered land" data-kind="Rock|Gem" data-rank="2" data-price="24">
+<div class="pic" style="fill:#2240a3"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>066</b><small>Preview</small></div>
+<div class="fb"><h3>Lapis Lazuli<small></small></h3>
+<div class="tags"><span class="rk r2">★★ Uncommon</span>
+<span>Rock</span><span>Gem</span></div>
+<dl><dt>Location</dt><dd>Underground Mausoleum · Dungeon wall / Undiscovered land · Dungeon wall</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>12–160 g</dd><dt>Price</dt><dd>24 Grim each</dd><dt>Mohs hardness</dt><dd>5.5</dd></dl><p class="lore">Deep blue rock containing lazurite, calcite and pyrite.</p></div></article><article class="fish" data-num="67" data-kana="Stibnite" data-site="Underground Mausoleum|Dungeon wall|Undiscovered land" data-kind="Mineral" data-rank="2" data-price="24">
+<div class="pic" style="fill:#636c7b"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>067</b><small>Preview</small></div>
+<div class="fb"><h3>Stibnite<small></small></h3>
+<div class="tags"><span class="rk r2">★★ Uncommon</span>
+<span>Mineral (sulfide)</span></div>
+<dl><dt>Location</dt><dd>Underground Mausoleum · Dungeon wall / Undiscovered land · Dungeon wall</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>12–160 g</dd><dt>Price</dt><dd>24 Grim each</dd><dt>Mohs hardness</dt><dd>2</dd></dl><p class="lore">Long metallic blades containing antimony.</p></div></article><article class="fish" data-num="68" data-kana="Spinel" data-site="Underground Mausoleum|Dungeon wall|Undiscovered land" data-kind="Mineral|Gem" data-rank="2" data-price="24">
+<div class="pic" style="fill:#cc325a"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>068</b><small>Preview</small></div>
+<div class="fb"><h3>Spinel<small></small></h3>
+<div class="tags"><span class="rk r2">★★ Uncommon</span>
+<span>Mineral (oxide)</span><span>Gem</span></div>
+<dl><dt>Location</dt><dd>Underground Mausoleum · Dungeon wall / Undiscovered land · Dungeon wall</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>12–160 g</dd><dt>Price</dt><dd>24 Grim each</dd><dt>Mohs hardness</dt><dd>8</dd></dl><p class="lore">Colorful octahedra, some red ones fluoresce.</p></div></article><article class="fish" data-num="69" data-kana="Turquoise" data-site="Underground Mausoleum|Dungeon wall|Undiscovered land" data-kind="Mineral|Gem" data-rank="2" data-price="24">
+<div class="pic" style="fill:#30b3bb"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>069</b><small>Preview</small></div>
+<div class="fb"><h3>Turquoise<small></small></h3>
+<div class="tags"><span class="rk r2">★★ Uncommon</span>
+<span>Mineral (phosphate)</span><span>Gem</span></div>
+<dl><dt>Location</dt><dd>Underground Mausoleum · Dungeon wall / Undiscovered land · Dungeon wall</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>12–160 g</dd><dt>Price</dt><dd>24 Grim each</dd><dt>Mohs hardness</dt><dd>5.5</dd></dl><p class="lore">Opaque, waxy blue to green veins.</p></div></article><article class="fish" data-num="70" data-kana="Ruby" data-site="Underground Mausoleum|Dungeon wall|Undiscovered land" data-kind="Mineral|Gem" data-rank="3" data-price="48">
+<div class="pic" style="fill:#c91942"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>070</b><small>Preview</small></div>
+<div class="fb"><h3>Ruby<small></small></h3>
+<div class="tags"><span class="rk r3">★★★ Rare</span>
+<span>Mineral (oxide)</span><span>Gem</span></div>
+<dl><dt>Location</dt><dd>Underground Mausoleum · Dungeon wall / Undiscovered land · Dungeon wall</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>5–90 g</dd><dt>Price</dt><dd>48 Grim each</dd><dt>Mohs hardness</dt><dd>9</dd></dl><p class="lore">Red corundum colored by chromium.</p></div></article><article class="fish" data-num="71" data-kana="Sapphire" data-site="Underground Mausoleum|Dungeon wall|Undiscovered land" data-kind="Mineral|Gem" data-rank="3" data-price="48">
+<div class="pic" style="fill:#234ebe"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>071</b><small>Preview</small></div>
+<div class="fb"><h3>Sapphire<small></small></h3>
+<div class="tags"><span class="rk r3">★★★ Rare</span>
+<span>Mineral (oxide)</span><span>Gem</span></div>
+<dl><dt>Location</dt><dd>Underground Mausoleum · Dungeon wall / Undiscovered land · Dungeon wall</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>5–90 g</dd><dt>Price</dt><dd>48 Grim each</dd><dt>Mohs hardness</dt><dd>9</dd></dl><p class="lore">Corundum often colored deep blue by iron and titanium.</p></div></article><article class="fish" data-num="72" data-kana="Rose Quartz" data-site="Deep Salt Cavern|Dungeon wall|Undiscovered land" data-kind="Mineral|Gem" data-rank="1" data-price="10">
+<div class="pic" style="fill:#ec9faa"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>072</b><small>Preview</small></div>
+<div class="fb"><h3>Rose Quartz<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Mineral (silicate)</span><span>Gem</span></div>
+<dl><dt>Location</dt><dd>Deep Salt Cavern · Dungeon wall / Undiscovered land · Dungeon wall</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>25–240 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>7</dd></dl><p class="lore">Translucent pale pink quartz.</p></div></article><article class="fish" data-num="73" data-kana="Citrine" data-site="Deep Salt Cavern|Dungeon wall|Undiscovered land" data-kind="Mineral|Gem" data-rank="1" data-price="10">
+<div class="pic" style="fill:#e4aa36"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>073</b><small>Preview</small></div>
+<div class="fb"><h3>Citrine<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Mineral (silicate)</span><span>Gem</span></div>
+<dl><dt>Location</dt><dd>Deep Salt Cavern · Dungeon wall / Undiscovered land · Dungeon wall</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>25–240 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>7</dd></dl><p class="lore">Clear yellow to honey-colored quartz prisms.</p></div></article><article class="fish" data-num="74" data-kana="Selenite" data-site="Deep Salt Cavern|Dungeon wall|Undiscovered land" data-kind="Mineral" data-rank="1" data-price="10">
+<div class="pic" style="fill:#c8e3e7"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>074</b><small>Preview</small></div>
+<div class="fb"><h3>Selenite<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Mineral (sulfate)</span></div>
+<dl><dt>Location</dt><dd>Deep Salt Cavern · Dungeon wall / Undiscovered land · Dungeon wall</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>25–240 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>2</dd></dl><p class="lore">Clear gypsum blades or prisms with a glassy to pearly luster.</p></div></article><article class="fish" data-num="75" data-kana="Lepidolite" data-site="Deep Salt Cavern|Dungeon wall|Undiscovered land" data-kind="Mineral" data-rank="1" data-price="10">
+<div class="pic" style="fill:#d79ac4"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>075</b><small>Preview</small></div>
+<div class="fb"><h3>Lepidolite<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Mineral (silicate)</span></div>
+<dl><dt>Location</dt><dd>Deep Salt Cavern · Dungeon wall / Undiscovered land · Dungeon wall</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>25–240 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>3</dd></dl><p class="lore">Pearly lilac mica flakes.</p></div></article><article class="fish" data-num="76" data-kana="Amethyst" data-site="Deep Salt Cavern|Dungeon wall|Undiscovered land" data-kind="Mineral|Gem" data-rank="2" data-price="24">
+<div class="pic" style="fill:#8846b2"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>076</b><small>Preview</small></div>
+<div class="fb"><h3>Amethyst<small></small></h3>
+<div class="tags"><span class="rk r2">★★ Uncommon</span>
+<span>Mineral (silicate)</span><span>Gem</span></div>
+<dl><dt>Location</dt><dd>Deep Salt Cavern · Dungeon wall / Undiscovered land · Dungeon wall</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>12–160 g</dd><dt>Price</dt><dd>24 Grim each</dd><dt>Mohs hardness</dt><dd>7</dd></dl><p class="lore">Purple quartz prisms lining cavities.</p></div></article><article class="fish" data-num="77" data-kana="Tourmaline" data-site="Deep Salt Cavern|Dungeon wall|Undiscovered land" data-kind="Mineral|Gem" data-rank="2" data-price="24">
+<div class="pic" style="fill:#287950"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>077</b><small>Preview</small></div>
+<div class="fb"><h3>Tourmaline<small></small></h3>
+<div class="tags"><span class="rk r2">★★ Uncommon</span>
+<span>Mineral (silicate)</span><span>Gem</span></div>
+<dl><dt>Location</dt><dd>Deep Salt Cavern · Dungeon wall / Undiscovered land · Dungeon wall</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>12–160 g</dd><dt>Price</dt><dd>24 Grim each</dd><dt>Mohs hardness</dt><dd>7.5</dd></dl><p class="lore">Rounded triangular prisms in many colors.</p></div></article><article class="fish" data-num="78" data-kana="Labradorite" data-site="Deep Salt Cavern|Dungeon wall|Undiscovered land" data-kind="Mineral|Gem" data-rank="2" data-price="24">
+<div class="pic" style="fill:#416387"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>078</b><small>Preview</small></div>
+<div class="fb"><h3>Labradorite<small></small></h3>
+<div class="tags"><span class="rk r2">★★ Uncommon</span>
+<span>Mineral (silicate)</span><span>Gem</span></div>
+<dl><dt>Location</dt><dd>Deep Salt Cavern · Dungeon wall / Undiscovered land · Dungeon wall</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>12–160 g</dd><dt>Price</dt><dd>24 Grim each</dd><dt>Mohs hardness</dt><dd>6</dd></dl><p class="lore">Dark feldspar with flashes of blue, green or gold.</p></div></article><article class="fish" data-num="79" data-kana="Aquamarine" data-site="Deep Salt Cavern|Dungeon wall|Undiscovered land" data-kind="Mineral|Gem" data-rank="3" data-price="48">
+<div class="pic" style="fill:#56c7df"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>079</b><small>Preview</small></div>
+<div class="fb"><h3>Aquamarine<small></small></h3>
+<div class="tags"><span class="rk r3">★★★ Rare</span>
+<span>Mineral (silicate)</span><span>Gem</span></div>
+<dl><dt>Location</dt><dd>Deep Salt Cavern · Dungeon wall / Undiscovered land · Dungeon wall</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>5–90 g</dd><dt>Price</dt><dd>48 Grim each</dd><dt>Mohs hardness</dt><dd>8</dd></dl><p class="lore">Clear blue prisms of beryl.</p></div></article><article class="fish" data-num="80" data-kana="Emerald" data-site="Deep Salt Cavern|Dungeon wall|Undiscovered land" data-kind="Mineral|Gem" data-rank="3" data-price="48">
+<div class="pic" style="fill:#139960"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>080</b><small>Preview</small></div>
+<div class="fb"><h3>Emerald<small></small></h3>
+<div class="tags"><span class="rk r3">★★★ Rare</span>
+<span>Mineral (silicate)</span><span>Gem</span></div>
+<dl><dt>Location</dt><dd>Deep Salt Cavern · Dungeon wall / Undiscovered land · Dungeon wall</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>5–90 g</dd><dt>Price</dt><dd>48 Grim each</dd><dt>Mohs hardness</dt><dd>8</dd></dl><p class="lore">Rich green beryl with tiny inclusions.</p></div></article><article class="fish" data-num="81" data-kana="Rhodochrosite" data-site="Deep Salt Cavern|Dungeon wall|Undiscovered land" data-kind="Mineral" data-rank="3" data-price="48">
+<div class="pic" style="fill:#e86b92"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>081</b><small>Preview</small></div>
+<div class="fb"><h3>Rhodochrosite<small></small></h3>
+<div class="tags"><span class="rk r3">★★★ Rare</span>
+<span>Mineral (carbonate)</span></div>
+<dl><dt>Location</dt><dd>Deep Salt Cavern · Dungeon wall / Undiscovered land · Dungeon wall</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>5–90 g</dd><dt>Price</dt><dd>48 Grim each</dd><dt>Mohs hardness</dt><dd>4</dd></dl><p class="lore">Rose-colored crystals or white-banded masses.</p></div></article><article class="fish" data-num="82" data-kana="Kyanite" data-site="Deep Salt Cavern|Dungeon wall|Undiscovered land" data-kind="Mineral" data-rank="3" data-price="48">
+<div class="pic" style="fill:#396fb3"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>082</b><small>Preview</small></div>
+<div class="fb"><h3>Kyanite<small></small></h3>
+<div class="tags"><span class="rk r3">★★★ Rare</span>
+<span>Mineral (silicate)</span></div>
+<dl><dt>Location</dt><dd>Deep Salt Cavern · Dungeon wall / Undiscovered land · Dungeon wall</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>5–90 g</dd><dt>Price</dt><dd>48 Grim each</dd><dt>Mohs hardness</dt><dd>4.5–5 / 6.5–7</dd></dl><p class="lore">Blue blade-shaped crystals with hardness that varies by crystal direction.</p></div></article><article class="fish" data-num="83" data-kana="Diamond" data-site="Rockhill Great Mine|Dungeon wall" data-kind="Mineral|Gem" data-rank="4" data-price="72">
+<div class="pic" style="fill:#bce4f3"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>083</b><small>Preview</small></div>
+<div class="fb"><h3>Diamond<small></small></h3>
+<div class="tags"><span class="rk r4">★★★★ Very rare</span>
+<span>Mineral (native element)</span><span>Gem</span></div>
+<dl><dt>Location</dt><dd>Rockhill Great Mine · Dungeon wall</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>2–55 g</dd><dt>Price</dt><dd>72 Grim each</dd><dt>Mohs hardness</dt><dd>10</dd></dl><p class="lore">Brilliant crystals often shaped like octahedra.</p></div></article><article class="fish" data-num="84" data-kana="Alexandrite" data-site="Underground Mausoleum|Dungeon wall|Undiscovered land" data-kind="Mineral|Gem" data-rank="4" data-price="72">
+<div class="pic" style="fill:#277c74"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>084</b><small>Preview</small></div>
+<div class="fb"><h3>Alexandrite<small></small></h3>
+<div class="tags"><span class="rk r4">★★★★ Very rare</span>
+<span>Mineral (oxide)</span><span>Gem</span></div>
+<dl><dt>Location</dt><dd>Underground Mausoleum · Dungeon wall / Undiscovered land · Dungeon wall</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>2–55 g</dd><dt>Price</dt><dd>72 Grim each</dd><dt>Mohs hardness</dt><dd>8.5</dd></dl><p class="lore">Blue-green in daylight and purple-red in warm light.</p></div></article><article class="fish" data-num="85" data-kana="Tanzanite" data-site="Verdan Highlands|Rock|Morga Sporewood" data-kind="Mineral|Gem" data-rank="4" data-price="72">
+<div class="pic" style="fill:#5956c3"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>085</b><small>Preview</small></div>
+<div class="fb"><h3>Tanzanite<small></small></h3>
+<div class="tags"><span class="rk r4">★★★★ Very rare</span>
+<span>Mineral (silicate)</span><span>Gem</span></div>
+<dl><dt>Location</dt><dd>Verdan Highlands · Rock / Morga Sporewood · Rock</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>2–55 g</dd><dt>Price</dt><dd>72 Grim each</dd><dt>Mohs hardness</dt><dd>6.5</dd></dl><p class="lore">Blue and purple tones shift with the viewing angle.</p></div></article><article class="fish" data-num="86" data-kana="Black Opal" data-site="Salta Salt Flats|Ground|Leaden Salt Basin" data-kind="Mineraloid|Gem" data-rank="4" data-price="72">
+<div class="pic" style="fill:#294663"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>086</b><small>Preview</small></div>
+<div class="fb"><h3>Black Opal<small></small></h3>
+<div class="tags"><span class="rk r4">★★★★ Very rare</span>
+<span>Mineraloid</span><span>Gem</span></div>
+<dl><dt>Location</dt><dd>Salta Salt Flats · Ground / Leaden Salt Basin · Ground</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>2–55 g</dd><dt>Price</dt><dd>72 Grim each</dd><dt>Mohs hardness</dt><dd>6</dd></dl><p class="lore">Rainbow flashes against dark gray or black.</p></div></article><article class="fish" data-num="87" data-kana="Benitoite" data-site="Deep Salt Cavern|Dungeon wall|Undiscovered land" data-kind="Mineral|Gem" data-rank="4" data-price="72">
+<div class="pic" style="fill:#2448bc"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>087</b><small>Preview</small></div>
+<div class="fb"><h3>Benitoite<small></small></h3>
+<div class="tags"><span class="rk r4">★★★★ Very rare</span>
+<span>Mineral (silicate)</span><span>Gem</span></div>
+<dl><dt>Location</dt><dd>Deep Salt Cavern · Dungeon wall / Undiscovered land · Dungeon wall</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>2–55 g</dd><dt>Price</dt><dd>72 Grim each</dd><dt>Mohs hardness</dt><dd>6.5</dd></dl><p class="lore">Deep blue crystals with bright blue-white fluorescence.</p></div></article><article class="fish" data-num="88" data-kana="Stony-Iron Meteorite" data-site="West Rockhill|Ground" data-kind="Meteorite" data-rank="4" data-price="72">
+<div class="pic" style="fill:#84914b"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>088</b><small>Preview</small></div>
+<div class="fb"><h3>Stony-Iron Meteorite<small></small></h3>
+<div class="tags"><span class="rk r4">★★★★ Very rare</span>
+<span>Meteorite</span></div>
+<dl><dt>Location</dt><dd>West Rockhill · Ground</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>90–530 g</dd><dt>Price</dt><dd>72 Grim each</dd><dt>Mohs hardness</dt><dd>about 4.5–7</dd></dl><p class="lore">Some specimens have olive-green olivine crystals scattered through silvery iron-nickel metal.</p></div></article><article class="fish" data-num="89" data-kana="Iron Meteorite" data-site="Salta Salt Flats|Ground|Leaden Salt Basin" data-kind="Meteorite" data-rank="4" data-price="72">
+<div class="pic" style="fill:#626977"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>089</b><small>Preview</small></div>
+<div class="fb"><h3>Iron Meteorite<small></small></h3>
+<div class="tags"><span class="rk r4">★★★★ Very rare</span>
+<span>Meteorite</span></div>
+<dl><dt>Location</dt><dd>Salta Salt Flats · Ground / Leaden Salt Basin · Ground</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>90–530 g</dd><dt>Price</dt><dd>72 Grim each</dd><dt>Mohs hardness</dt><dd>4.5</dd></dl><p class="lore">Heavy silver-gray iron and nickel.</p></div></article><article class="fish" data-num="90" data-kana="Moldavite" data-site="Verdan Highlands|Ground|Morga Sporewood" data-kind="Natural glass|Gem" data-rank="4" data-price="72">
+<div class="pic" style="fill:#5a8139"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>090</b><small>Preview</small></div>
+<div class="fb"><h3>Moldavite<small></small></h3>
+<div class="tags"><span class="rk r4">★★★★ Very rare</span>
+<span>Natural glass (impact glass)</span><span>Gem</span></div>
+<dl><dt>Location</dt><dd>Verdan Highlands · Ground / Morga Sporewood · Ground</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>2–55 g</dd><dt>Price</dt><dd>72 Grim each</dd><dt>Mohs hardness</dt><dd>5.5</dd></dl><p class="lore">Translucent olive glass with a deeply textured surface.</p></div></article><article class="fish" data-num="91" data-kana="White Marble" data-site="West Rockhill|Rock|Rockhill Great Mine|Dungeon wall" data-kind="Rock" data-rank="1" data-price="10">
+<div class="pic" style="fill:#e3e2dd"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>091</b><small>Preview</small></div>
+<div class="fb"><h3>White Marble<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Rock</span></div>
+<dl><dt>Location</dt><dd>West Rockhill · Rock / Rockhill Great Mine · Dungeon wall</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>80–480 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>about 3</dd></dl><p class="lore">Dense white to milky metamorphic rock with a soft sheen when polished.</p></div></article><article class="fish" data-num="92" data-kana="Granite" data-site="West Rockhill|Rock|Ground" data-kind="Rock" data-rank="1" data-price="10">
+<div class="pic" style="fill:#b6afac"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>092</b><small>Preview</small></div>
+<div class="fb"><h3>Granite<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Rock</span></div>
+<dl><dt>Location</dt><dd>West Rockhill · Rock / West Rockhill · Ground</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>80–480 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>about 6</dd></dl><p class="lore">Hard, pale gray igneous rock flecked with black.</p></div></article><article class="fish" data-num="93" data-kana="Limestone" data-site="West Rockhill|Rock|Ground" data-kind="Rock" data-rank="1" data-price="10">
+<div class="pic" style="fill:#cdc3af"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>093</b><small>Preview</small></div>
+<div class="fb"><h3>Limestone<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Rock</span></div>
+<dl><dt>Location</dt><dd>West Rockhill · Rock / West Rockhill · Ground</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>80–480 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>about 3</dd></dl><p class="lore">White, gray or pale brown sedimentary rock that reacts with acid.</p></div></article><article class="fish" data-num="94" data-kana="Sandstone" data-site="West Rockhill|Rock|Ground" data-kind="Rock" data-rank="1" data-price="10">
+<div class="pic" style="fill:#bd9260"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>094</b><small>Preview</small></div>
+<div class="fb"><h3>Sandstone<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Rock</span></div>
+<dl><dt>Location</dt><dd>West Rockhill · Rock / West Rockhill · Ground</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>80–480 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>about 6</dd></dl><p class="lore">Yellow-brown to gray sedimentary rock made of cemented sand grains.</p></div></article><article class="fish" data-num="95" data-kana="Basalt" data-site="West Rockhill|Rock" data-kind="Rock" data-rank="1" data-price="10">
+<div class="pic" style="fill:#3f4752"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>095</b><small>Preview</small></div>
+<div class="fb"><h3>Basalt<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Rock</span></div>
+<dl><dt>Location</dt><dd>West Rockhill · Rock</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>80–480 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>about 6</dd></dl><p class="lore">Dark, dense volcanic rock that can form columns.</p></div></article><article class="fish" data-num="96" data-kana="Slate" data-site="West Rockhill|Rock" data-kind="Rock" data-rank="1" data-price="10">
+<div class="pic" style="fill:#535865"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>096</b><small>Preview</small></div>
+<div class="fb"><h3>Slate<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Rock</span></div>
+<dl><dt>Location</dt><dd>West Rockhill · Rock</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>80–480 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>about 4</dd></dl><p class="lore">Dark gray to black metamorphic rock that splits into thin sheets.</p></div></article><article class="fish" data-num="97" data-kana="Pumice" data-site="West Rockhill|Ground" data-kind="Rock" data-rank="1" data-price="10">
+<div class="pic" style="fill:#cdc9bd"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>097</b><small>Preview</small></div>
+<div class="fb"><h3>Pumice<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Rock</span></div>
+<dl><dt>Location</dt><dd>West Rockhill · Ground</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>20–120 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>about 6</dd></dl><p class="lore">Pale, porous volcanic rock that can float.</p></div></article><article class="fish" data-num="98" data-kana="Tuff" data-site="West Rockhill|Rock|Ground" data-kind="Rock" data-rank="1" data-price="10">
+<div class="pic" style="fill:#a2ae96"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>098</b><small>Preview</small></div>
+<div class="fb"><h3>Tuff<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Rock</span></div>
+<dl><dt>Location</dt><dd>West Rockhill · Rock / West Rockhill · Ground</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>80–480 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>about 4</dd></dl><p class="lore">Pale gray to green pyroclastic rock formed from consolidated volcanic ash.</p></div></article><article class="fish" data-num="99" data-kana="Porphyry" data-site="West Rockhill|Rock|Rockhill Great Mine|Dungeon wall" data-kind="Rock" data-rank="1" data-price="10">
+<div class="pic" style="fill:#874754"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>099</b><small>Preview</small></div>
+<div class="fb"><h3>Porphyry<small></small></h3>
+<div class="tags"><span class="rk r1">★ Common</span>
+<span>Rock</span></div>
+<dl><dt>Location</dt><dd>West Rockhill · Rock / Rockhill Great Mine · Dungeon wall</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>80–480 g</dd><dt>Price</dt><dd>10 Grim each</dd><dt>Mohs hardness</dt><dd>about 6</dd></dl><p class="lore">Dark red or gray igneous rock dotted with white crystals.</p></div></article><article class="fish" data-num="100" data-kana="Black Marble" data-site="Rockhill Great Mine|Dungeon wall" data-kind="Rock" data-rank="2" data-price="24">
+<div class="pic" style="fill:#292930"><svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
+<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
+<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
+<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
+<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
+</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
+<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
+<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
+</svg><b>100</b><small>Preview</small></div>
+<div class="fb"><h3>Black Marble<small></small></h3>
+<div class="tags"><span class="rk r2">★★ Uncommon</span>
+<span>Rock</span></div>
+<dl><dt>Location</dt><dd>Rockhill Great Mine · Dungeon wall</dd><dt>Method</dt><dd>Use an iron pickaxe</dd><dt>Weight</dt><dd>80–480 g</dd><dt>Price</dt><dd>24 Grim each</dd><dt>Mohs hardness</dt><dd>about 3</dd></dl><p class="lore">Dense black metamorphic rock with white veins.</p></div></article>
+</section>
+<h2>Mineral facts</h2>
+<p>Blue aquamarine and green emerald are both varieties of beryl.</p>
+</main><footer><a href="../en/">Back to the game guide</a></footer>
+<script>
+const byId = id => document.getElementById(id);
+const grid = byId('grid'), cards = [...grid.children];
+function update(){
+  const query = byId('query').value.trim().normalize('NFKC').toLowerCase();
+  const order = byId('order').value;
+  const match = (d,k) => !byId(k).value || d[k].split('|').includes(byId(k).value);
+  let count = 0;
+  for(const card of cards){
+    card.hidden = !['site','kind','rank'].every(k => match(card.dataset,k))
+      || !card.textContent.normalize('NFKC').toLowerCase().includes(query);
+    if(!card.hidden) count++;
+  }
+  cards.sort((a,b) => {
+    const x=a.dataset, y=b.dataset;
+    const cmp = order==='kana' ? x.kana.localeCompare(y.kana,document.documentElement.lang)
+      : order==='num' ? 0 : y[order]-x[order];
+    return cmp || x.num-y.num;
+  });
+  grid.append(...cards);
+  byId('count').textContent = count ? count+' / '+cards.length : (document.documentElement.lang==='en' ? 'No matching stones' : '該当する石がありません');
+}
+byId('filters').addEventListener('input',update);
+byId('clear').onclick = () => {byId('filters').reset(); update();};
+update();
+</script></body></html>
