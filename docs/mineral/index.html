@@ -74,6 +74,10 @@ tr{margin-bottom:10px;background:white;border:1px solid var(--line);border-radiu
 td{border:0;padding:0}td:first-child{font-weight:bold;color:var(--green)}
 td:nth-child(2){font-size:14px;color:var(--dim)}td:last-child{width:auto;margin-top:6px;border-top:1px solid var(--line);padding-top:6px}}
 @media(max-width:560px){.bar label{flex-direction:column;align-items:stretch}.bar select{width:100%;flex:auto}}
+
+.pic .art{display:block;width:100%;height:100%}
+.pic .art img{display:block;width:100%;height:100%;object-fit:contain}
+.pic b,.pic small{pointer-events:none}
 </style></head>
 <body><header class="hero"><div class="in">
 <a class="language" href="en.html">English</a>
@@ -90,1408 +94,508 @@ td:nth-child(2){font-size:14px;color:var(--dim)}td:last-child{width:auto;margin-
 <p>買取は重さや質によらず、石ごとに単価を決める予定です。割増は「余りをまとめて売る」を使ったときだけ。下の3種が各1個揃うごとに、合計の25%を加算します（端数切り捨て）。割増を含む週の上限はキャラクターごとに4,000グリムの予定です。売却後も記録は残す予定です。下の金額は1組あたりの割増額の目安です。</p>
 <ul><li>方解石 + 磁鉄鉱 + 赤鉄鉱（+9グリム）</li><li>石英 + 煙水晶 + 水晶クラスター（+20グリム）</li><li>紅水晶 + 黄水晶 + 紫水晶（+11グリム）</li></ul></details></section>
 <h2>石を探す <span class="n">全100種</span></h2>
-<p class="dim">結晶の図は色の見本です。実際の形や模様は各欄の説明をご覧ください。</p>
+<p class="dim">全100種に絵があります。絵を押すと大きく表示します。</p>
 <form id="filters" class="bar" onsubmit="return false">
 <label>検索<input type="search" id="query" placeholder="名前・読み・英名・色など"></label><label class="s">採れる所<select id="site"><option value="">すべて</option><option value="ロックヒル西部">ロックヒル西部</option><option value="岩">岩</option><option value="地面">地面</option><option value="ヴェルダン高原">ヴェルダン高原</option><option value="モルガ胞子林">モルガ胞子林</option><option value="ミストヴェイル密林">ミストヴェイル密林</option><option value="川">川</option><option value="エメル海岸">エメル海岸</option><option value="浜">浜</option><option value="サルタ塩湖跡">サルタ塩湖跡</option><option value="鈍色の塩底">鈍色の塩底</option><option value="ロックヒル大坑道">ロックヒル大坑道</option><option value="ダンジョンの壁">ダンジョンの壁</option><option value="地下霊廟">地下霊廟</option><option value="未発見の地">未発見の地</option><option value="地底塩窟">地底塩窟</option></select></label><label class="s">珍しさ<select id="rank"><option value="">すべて</option><option value="1">よく出る</option><option value="2">少なめ</option><option value="3">珍しい</option><option value="4">特に珍しい</option></select></label><label class="s">分類<select id="kind"><option value="">すべて</option><option value="鉱物">鉱物</option><option value="宝石">宝石</option><option value="生き物由来">生き物由来</option><option value="火山ガラス">火山ガラス</option><option value="鉱物粒の集合">鉱物粒の集合</option><option value="岩石">岩石</option><option value="準鉱物">準鉱物</option><option value="隕石">隕石</option><option value="天然ガラス">天然ガラス</option></select></label><label class="s">並べ替え<select id="order"><option value="num">図鑑順</option><option value="kana">あいうえお順</option><option value="rank">珍しい順</option><option value="price">買取額の高い順</option></select></label>
 <button type="button" id="clear">条件を戻す</button><span class="cnt" role="status" id="count">100 / 100</span></form>
 <section class="grid" id="grid" aria-label="グリオン鉱物図鑑">
 <article class="fish" data-num="1" data-kana="せきえい" data-site="ロックヒル西部|岩|地面" data-kind="鉱物" data-rank="1" data-price="8">
-<div class="pic" style="fill:#a6d9ee"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>001</b><small>予定</small></div>
+<div class="pic" style="fill:#a6d9ee"><a class="art" href="img/001l.webp" target="_blank" rel="noopener"><img src="img/001.webp" alt="石英" loading="lazy" width="320" height="123"></a><b>001</b><small>予定</small></div>
 <div class="fb"><h3>石英<small>せきえい · Quartz</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>鉱物（ケイ酸塩）</span></div>
 <dl><dt>採れる所</dt><dd>ロックヒル西部 · 岩 / ロックヒル西部 · 地面</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>20〜180 g</dd><dt>買取</dt><dd>8グリム／個</dd><dt>モース硬度</dt><dd>7</dd></dl><p class="lore">無色透明〜白の六角柱状結晶、ガラス光沢。</p></div></article><article class="fish" data-num="2" data-kana="ほうかいせき" data-site="ロックヒル西部|岩|地面" data-kind="鉱物" data-rank="1" data-price="10">
-<div class="pic" style="fill:#eac792"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>002</b><small>予定</small></div>
+<div class="pic" style="fill:#eac792"><a class="art" href="img/002l.webp" target="_blank" rel="noopener"><img src="img/002.webp" alt="方解石" loading="lazy" width="320" height="123"></a><b>002</b><small>予定</small></div>
 <div class="fb"><h3>方解石<small>ほうかいせき · Calcite</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>鉱物（炭酸塩）</span></div>
 <dl><dt>採れる所</dt><dd>ロックヒル西部 · 岩 / ロックヒル西部 · 地面</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>25〜210 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>3</dd></dl><p class="lore">無色・白・淡黄色など。3方向に割れて斜めの菱面体になり複屈折を示す。</p></div></article><article class="fish" data-num="3" data-kana="じてっこう" data-site="ロックヒル西部|岩|地面" data-kind="鉱物" data-rank="1" data-price="14">
-<div class="pic" style="fill:#35465c"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>003</b><small>予定</small></div>
+<div class="pic" style="fill:#35465c"><a class="art" href="img/003l.webp" target="_blank" rel="noopener"><img src="img/003.webp" alt="磁鉄鉱" loading="lazy" width="320" height="123"></a><b>003</b><small>予定</small></div>
 <div class="fb"><h3>磁鉄鉱<small>じてっこう · Magnetite</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>鉱物（酸化物）</span></div>
 <dl><dt>採れる所</dt><dd>ロックヒル西部 · 岩 / ロックヒル西部 · 地面</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>45〜330 g</dd><dt>買取</dt><dd>14グリム／個</dd><dt>モース硬度</dt><dd>5.5〜6.5</dd></dl><p class="lore">鉄黒色の正八面体結晶で磁石に強く引かれる。</p></div></article><article class="fish" data-num="4" data-kana="せきてっこう" data-site="ロックヒル西部|岩|地面" data-kind="鉱物" data-rank="1" data-price="14">
-<div class="pic" style="fill:#77636a"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>004</b><small>予定</small></div>
+<div class="pic" style="fill:#77636a"><a class="art" href="img/004l.webp" target="_blank" rel="noopener"><img src="img/004.webp" alt="赤鉄鉱" loading="lazy" width="320" height="123"></a><b>004</b><small>予定</small></div>
 <div class="fb"><h3>赤鉄鉱<small>せきてっこう · Hematite</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>鉱物（酸化物）</span></div>
 <dl><dt>採れる所</dt><dd>ロックヒル西部 · 岩 / ロックヒル西部 · 地面</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>40〜300 g</dd><dt>買取</dt><dd>14グリム／個</dd><dt>モース硬度</dt><dd>5.5〜6.5</dd></dl><p class="lore">銀灰〜黒色の板状・塊状だが粉の筋は赤褐色。</p></div></article><article class="fish" data-num="5" data-kana="せいちょうせき" data-site="ロックヒル西部|岩|地面" data-kind="鉱物" data-rank="1" data-price="10">
-<div class="pic" style="fill:#e6bbaa"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>005</b><small>予定</small></div>
+<div class="pic" style="fill:#e6bbaa"><a class="art" href="img/005l.webp" target="_blank" rel="noopener"><img src="img/005.webp" alt="正長石" loading="lazy" width="320" height="123"></a><b>005</b><small>予定</small></div>
 <div class="fb"><h3>正長石<small>せいちょうせき · Orthoclase</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>鉱物（ケイ酸塩）</span></div>
 <dl><dt>採れる所</dt><dd>ロックヒル西部 · 岩 / ロックヒル西部 · 地面</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>25〜240 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>6</dd></dl><p class="lore">乳白〜淡紅色の柱状・板状、2方向に直角に割れる。</p></div></article><article class="fish" data-num="6" data-kana="しろうんも" data-site="ロックヒル西部|岩|地面" data-kind="鉱物" data-rank="1" data-price="10">
-<div class="pic" style="fill:#ced3da"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>006</b><small>予定</small></div>
+<div class="pic" style="fill:#ced3da"><a class="art" href="img/006l.webp" target="_blank" rel="noopener"><img src="img/006.webp" alt="白雲母" loading="lazy" width="320" height="123"></a><b>006</b><small>予定</small></div>
 <div class="fb"><h3>白雲母<small>しろうんも · Muscovite</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>鉱物（ケイ酸塩）</span></div>
 <dl><dt>採れる所</dt><dd>ロックヒル西部 · 岩 / ロックヒル西部 · 地面</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>25〜240 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>2.5</dd></dl><p class="lore">銀白色の真珠光沢、擬六角板状で紙のように薄く剥がれる。</p></div></article><article class="fish" data-num="7" data-kana="くろうんも" data-site="ロックヒル西部|岩|地面" data-kind="鉱物" data-rank="1" data-price="10">
-<div class="pic" style="fill:#493b35"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>007</b><small>予定</small></div>
+<div class="pic" style="fill:#493b35"><a class="art" href="img/007l.webp" target="_blank" rel="noopener"><img src="img/007.webp" alt="黒雲母" loading="lazy" width="320" height="123"></a><b>007</b><small>予定</small></div>
 <div class="fb"><h3>黒雲母<small>くろうんも · Biotite</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>鉱物（ケイ酸塩）</span></div>
 <dl><dt>採れる所</dt><dd>ロックヒル西部 · 岩 / ロックヒル西部 · 地面</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>25〜240 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>3</dd></dl><p class="lore">黒〜暗褐色の板状、薄い片に剥がれて弾力がある。</p></div></article><article class="fish" data-num="8" data-kana="かっせき" data-site="ロックヒル西部|岩|地面" data-kind="鉱物" data-rank="1" data-price="10">
-<div class="pic" style="fill:#b0cabe"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>008</b><small>予定</small></div>
+<div class="pic" style="fill:#b0cabe"><a class="art" href="img/008l.webp" target="_blank" rel="noopener"><img src="img/008.webp" alt="滑石" loading="lazy" width="320" height="123"></a><b>008</b><small>予定</small></div>
 <div class="fb"><h3>滑石<small>かっせき · Talc</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>鉱物（ケイ酸塩）</span></div>
 <dl><dt>採れる所</dt><dd>ロックヒル西部 · 岩 / ロックヒル西部 · 地面</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>25〜240 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>1</dd></dl><p class="lore">白〜淡緑の葉片状・塊状、爪で傷つき脂のように滑らか。</p></div></article><article class="fish" data-num="9" data-kana="おうてっこう" data-site="ロックヒル西部|岩" data-kind="鉱物" data-rank="2" data-price="24">
-<div class="pic" style="fill:#dba339"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>009</b><small>予定</small></div>
+<div class="pic" style="fill:#dba339"><a class="art" href="img/009l.webp" target="_blank" rel="noopener"><img src="img/009.webp" alt="黄鉄鉱" loading="lazy" width="320" height="123"></a><b>009</b><small>予定</small></div>
 <div class="fb"><h3>黄鉄鉱<small>おうてっこう · Pyrite</small></h3>
 <div class="tags"><span class="rk r2">★★ 少なめ</span>
 <span>鉱物（硫化物）</span></div>
 <dl><dt>採れる所</dt><dd>ロックヒル西部 · 岩</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>30〜260 g</dd><dt>買取</dt><dd>24グリム／個</dd><dt>モース硬度</dt><dd>6〜6.5</dd></dl><p class="lore">真鍮色の立方体・十二面体、粉の筋は緑黒色。</p></div></article><article class="fish" data-num="10" data-kana="けむりずいしょう" data-site="ロックヒル西部|岩" data-kind="鉱物|宝石" data-rank="2" data-price="24">
-<div class="pic" style="fill:#735344"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>010</b><small>予定</small></div>
+<div class="pic" style="fill:#735344"><a class="art" href="img/010l.webp" target="_blank" rel="noopener"><img src="img/010.webp" alt="煙水晶" loading="lazy" width="320" height="123"></a><b>010</b><small>予定</small></div>
 <div class="fb"><h3>煙水晶<small>けむりずいしょう · Smoky Quartz</small></h3>
 <div class="tags"><span class="rk r2">★★ 少なめ</span>
 <span>鉱物（ケイ酸塩）</span><span>宝石</span></div>
 <dl><dt>採れる所</dt><dd>ロックヒル西部 · 岩</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>12〜160 g</dd><dt>買取</dt><dd>24グリム／個</dd><dt>モース硬度</dt><dd>7</dd></dl><p class="lore">茶褐〜黒褐色の透明〜半透明な六角柱状の石英。</p></div></article><article class="fish" data-num="11" data-kana="すいしょうくらすたー" data-site="ロックヒル西部|岩" data-kind="鉱物" data-rank="3" data-price="48">
-<div class="pic" style="fill:#b9def1"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>011</b><small>予定</small></div>
+<div class="pic" style="fill:#b9def1"><a class="art" href="img/011l.webp" target="_blank" rel="noopener"><img src="img/011.webp" alt="水晶クラスター" loading="lazy" width="320" height="123"></a><b>011</b><small>予定</small></div>
 <div class="fb"><h3>水晶クラスター<small>すいしょうくらすたー · Quartz Cluster</small></h3>
 <div class="tags"><span class="rk r3">★★★ 珍しい</span>
 <span>鉱物（ケイ酸塩）</span></div>
 <dl><dt>採れる所</dt><dd>ロックヒル西部 · 岩</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>5〜90 g</dd><dt>買取</dt><dd>48グリム／個</dd><dt>モース硬度</dt><dd>7</dd></dl><p class="lore">母岩の上に無数の透明な六角柱が群生した水晶の塊。</p></div></article><article class="fish" data-num="12" data-kana="めのう" data-site="ヴェルダン高原|地面|モルガ胞子林" data-kind="鉱物|宝石" data-rank="1" data-price="10">
-<div class="pic" style="fill:#c57959"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>012</b><small>予定</small></div>
+<div class="pic" style="fill:#c57959"><a class="art" href="img/012l.webp" target="_blank" rel="noopener"><img src="img/012.webp" alt="瑪瑙" loading="lazy" width="320" height="123"></a><b>012</b><small>予定</small></div>
 <div class="fb"><h3>瑪瑙<small>めのう · Agate</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>鉱物（ケイ酸塩）</span><span>宝石</span></div>
 <dl><dt>採れる所</dt><dd>ヴェルダン高原 · 地面 / モルガ胞子林 · 地面</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>25〜240 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>7</dd></dl><p class="lore">潜晶質石英の塊状で、同心円や帯状の多彩な縞模様。</p></div></article><article class="fish" data-num="13" data-kana="へきぎょく" data-site="ヴェルダン高原|岩|地面|モルガ胞子林" data-kind="鉱物|宝石" data-rank="1" data-price="10">
-<div class="pic" style="fill:#b14732"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>013</b><small>予定</small></div>
+<div class="pic" style="fill:#b14732"><a class="art" href="img/013l.webp" target="_blank" rel="noopener"><img src="img/013.webp" alt="碧玉" loading="lazy" width="320" height="123"></a><b>013</b><small>予定</small></div>
 <div class="fb"><h3>碧玉<small>へきぎょく · Jasper</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>鉱物（ケイ酸塩）</span><span>宝石</span></div>
 <dl><dt>採れる所</dt><dd>ヴェルダン高原 · 岩 / ヴェルダン高原 · 地面 / モルガ胞子林 · 岩 / モルガ胞子林 · 地面</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>25〜240 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>7</dd></dl><p class="lore">赤・黄・緑などの不透明で緻密な塊状の潜晶質石英。</p></div></article><article class="fish" data-num="14" data-kana="じゃもんせき" data-site="ヴェルダン高原|岩|地面|モルガ胞子林" data-kind="鉱物" data-rank="1" data-price="10">
-<div class="pic" style="fill:#619249"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>014</b><small>予定</small></div>
+<div class="pic" style="fill:#619249"><a class="art" href="img/014l.webp" target="_blank" rel="noopener"><img src="img/014.webp" alt="蛇紋石" loading="lazy" width="320" height="123"></a><b>014</b><small>予定</small></div>
 <div class="fb"><h3>蛇紋石<small>じゃもんせき · Serpentine</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>鉱物（ケイ酸塩）</span></div>
 <dl><dt>採れる所</dt><dd>ヴェルダン高原 · 岩 / ヴェルダン高原 · 地面 / モルガ胞子林 · 岩 / モルガ胞子林 · 地面</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>25〜240 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>4</dd></dl><p class="lore">濃緑〜黄緑の蝋光沢、塊状や葉片状（繊維状もあり）。</p></div></article><article class="fish" data-num="15" data-kana="けいかぼく" data-site="ヴェルダン高原|地面|モルガ胞子林" data-kind="生き物由来" data-rank="1" data-price="10">
-<div class="pic" style="fill:#996035"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>015</b><small>予定</small></div>
+<div class="pic" style="fill:#996035"><a class="art" href="img/015l.webp" target="_blank" rel="noopener"><img src="img/015.webp" alt="珪化木" loading="lazy" width="320" height="123"></a><b>015</b><small>予定</small></div>
 <div class="fb"><h3>珪化木<small>けいかぼく · Petrified Wood</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>生き物由来（鉱化化石）</span></div>
 <dl><dt>採れる所</dt><dd>ヴェルダン高原 · 地面 / モルガ胞子林 · 地面</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>25〜240 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>7</dd></dl><p class="lore">太古の木が石英類に置き換わった石、木目や年輪を残す。</p></div></article><article class="fish" data-num="16" data-kana="りょくれんせき" data-site="ヴェルダン高原|岩|モルガ胞子林" data-kind="鉱物" data-rank="1" data-price="10">
-<div class="pic" style="fill:#83952f"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>016</b><small>予定</small></div>
+<div class="pic" style="fill:#83952f"><a class="art" href="img/016l.webp" target="_blank" rel="noopener"><img src="img/016.webp" alt="緑簾石" loading="lazy" width="320" height="123"></a><b>016</b><small>予定</small></div>
 <div class="fb"><h3>緑簾石<small>りょくれんせき · Epidote</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>鉱物（ケイ酸塩）</span></div>
 <dl><dt>採れる所</dt><dd>ヴェルダン高原 · 岩 / モルガ胞子林 · 岩</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>25〜240 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>6.5</dd></dl><p class="lore">黄緑〜暗緑色の柱状結晶で、柱面に縦の細かい筋がある。</p></div></article><article class="fish" data-num="17" data-kana="くじゃくせき" data-site="ロックヒル西部|岩|地面|ヴェルダン高原|モルガ胞子林" data-kind="鉱物" data-rank="2" data-price="36">
-<div class="pic" style="fill:#15895d"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>017</b><small>予定</small></div>
+<div class="pic" style="fill:#15895d"><a class="art" href="img/017l.webp" target="_blank" rel="noopener"><img src="img/017.webp" alt="孔雀石" loading="lazy" width="320" height="123"></a><b>017</b><small>予定</small></div>
 <div class="fb"><h3>孔雀石<small>くじゃくせき · Malachite</small></h3>
 <div class="tags"><span class="rk r2">★★ 少なめ</span>
 <span>鉱物（炭酸塩）</span></div>
 <dl><dt>採れる所</dt><dd>ロックヒル西部 · 岩 / ロックヒル西部 · 地面 / ヴェルダン高原 · 岩 / ヴェルダン高原 · 地面 / モルガ胞子林 · 岩 / モルガ胞子林 · 地面</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>15〜140 g</dd><dt>買取</dt><dd>36グリム／個</dd><dt>モース硬度</dt><dd>3.5〜4</dd></dl><p class="lore">濃淡の緑が帯を描くぶどう状・腎臓状の塊。</p></div></article><article class="fish" data-num="18" data-kana="らんどうこう" data-site="ヴェルダン高原|岩|モルガ胞子林" data-kind="鉱物" data-rank="2" data-price="24">
-<div class="pic" style="fill:#2448ae"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>018</b><small>予定</small></div>
+<div class="pic" style="fill:#2448ae"><a class="art" href="img/018l.webp" target="_blank" rel="noopener"><img src="img/018.webp" alt="藍銅鉱" loading="lazy" width="320" height="123"></a><b>018</b><small>予定</small></div>
 <div class="fb"><h3>藍銅鉱<small>らんどうこう · Azurite</small></h3>
 <div class="tags"><span class="rk r2">★★ 少なめ</span>
 <span>鉱物（炭酸塩）</span></div>
 <dl><dt>採れる所</dt><dd>ヴェルダン高原 · 岩 / モルガ胞子林 · 岩</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>12〜160 g</dd><dt>買取</dt><dd>24グリム／個</dd><dt>モース硬度</dt><dd>4</dd></dl><p class="lore">深い群青色の柱状・板状結晶、孔雀石と共生しやすい。</p></div></article><article class="fish" data-num="19" data-kana="こくようせき" data-site="ヴェルダン高原|岩|モルガ胞子林" data-kind="火山ガラス" data-rank="2" data-price="24">
-<div class="pic" style="fill:#272836"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>019</b><small>予定</small></div>
+<div class="pic" style="fill:#272836"><a class="art" href="img/019l.webp" target="_blank" rel="noopener"><img src="img/019.webp" alt="黒曜石" loading="lazy" width="320" height="123"></a><b>019</b><small>予定</small></div>
 <div class="fb"><h3>黒曜石<small>こくようせき · Obsidian</small></h3>
 <div class="tags"><span class="rk r2">★★ 少なめ</span>
 <span>火山ガラス</span></div>
 <dl><dt>採れる所</dt><dd>ヴェルダン高原 · 岩 / モルガ胞子林 · 岩</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>12〜160 g</dd><dt>買取</dt><dd>24グリム／個</dd><dt>モース硬度</dt><dd>5.5</dd></dl><p class="lore">漆黒〜暗褐色の非晶質ガラス、鋭い貝殻状の割れ口。</p></div></article><article class="fish" data-num="20" data-kana="かんらんせき" data-site="ヴェルダン高原|岩|地面|モルガ胞子林" data-kind="鉱物|宝石" data-rank="2" data-price="24">
-<div class="pic" style="fill:#a7ba39"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>020</b><small>予定</small></div>
+<div class="pic" style="fill:#a7ba39"><a class="art" href="img/020l.webp" target="_blank" rel="noopener"><img src="img/020.webp" alt="橄欖石" loading="lazy" width="320" height="123"></a><b>020</b><small>予定</small></div>
 <div class="fb"><h3>橄欖石<small>かんらんせき · Olivine</small></h3>
 <div class="tags"><span class="rk r2">★★ 少なめ</span>
 <span>鉱物（ケイ酸塩）</span><span>宝石</span></div>
 <dl><dt>採れる所</dt><dd>ヴェルダン高原 · 岩 / ヴェルダン高原 · 地面 / モルガ胞子林 · 岩 / モルガ胞子林 · 地面</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>12〜160 g</dd><dt>買取</dt><dd>24グリム／個</dd><dt>モース硬度</dt><dd>7</dd></dl><p class="lore">澄んだ黄緑〜オリーブ色の短柱状・粒状結晶。</p></div></article><article class="fish" data-num="21" data-kana="てんがせき" data-site="ヴェルダン高原|岩|モルガ胞子林" data-kind="鉱物|宝石" data-rank="2" data-price="24">
-<div class="pic" style="fill:#54bfb8"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>021</b><small>予定</small></div>
+<div class="pic" style="fill:#54bfb8"><a class="art" href="img/021l.webp" target="_blank" rel="noopener"><img src="img/021.webp" alt="天河石" loading="lazy" width="320" height="123"></a><b>021</b><small>予定</small></div>
 <div class="fb"><h3>天河石<small>てんがせき · Amazonite</small></h3>
 <div class="tags"><span class="rk r2">★★ 少なめ</span>
 <span>鉱物（ケイ酸塩）</span><span>宝石</span></div>
 <dl><dt>採れる所</dt><dd>ヴェルダン高原 · 岩 / モルガ胞子林 · 岩</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>12〜160 g</dd><dt>買取</dt><dd>24グリム／個</dd><dt>モース硬度</dt><dd>6</dd></dl><p class="lore">青緑〜空色の長石で、白い格子状の筋が出ることがある。</p></div></article><article class="fish" data-num="22" data-kana="むしいりこはく" data-site="ヴェルダン高原|地面|モルガ胞子林" data-kind="生き物由来|宝石" data-rank="3" data-price="48">
-<div class="pic" style="fill:#e69420"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>022</b><small>予定</small></div>
+<div class="pic" style="fill:#e69420"><a class="art" href="img/022l.webp" target="_blank" rel="noopener"><img src="img/022.webp" alt="虫入り琥珀" loading="lazy" width="320" height="123"></a><b>022</b><small>予定</small></div>
 <div class="fb"><h3>虫入り琥珀<small>むしいりこはく · Amber with an Insect</small></h3>
 <div class="tags"><span class="rk r3">★★★ 珍しい</span>
 <span>生き物由来</span><span>宝石</span></div>
 <dl><dt>採れる所</dt><dd>ヴェルダン高原 · 地面 / モルガ胞子林 · 地面</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>5〜90 g</dd><dt>買取</dt><dd>48グリム／個</dd><dt>モース硬度</dt><dd>2〜2.5</dd></dl><p class="lore">透明な蜂蜜色の樹脂化石で、中に太古の虫や葉を封じる。</p></div></article><article class="fish" data-num="23" data-kana="さてつ" data-site="ミストヴェイル密林|川" data-kind="鉱物粒の集合" data-rank="1" data-price="10">
-<div class="pic" style="fill:#42434a"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>023</b><small>予定</small></div>
+<div class="pic" style="fill:#42434a"><a class="art" href="img/023l.webp" target="_blank" rel="noopener"><img src="img/023.webp" alt="砂鉄" loading="lazy" width="320" height="123"></a><b>023</b><small>予定</small></div>
 <div class="fb"><h3>砂鉄<small>さてつ · Iron Sand</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>鉱物粒の集合（酸化物主体）</span></div>
 <dl><dt>採れる所</dt><dd>ミストヴェイル密林 · 川</dd><dt>採り方</dt><dd>川の皿ですくう</dd><dt>重さ</dt><dd>3〜45 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>約5.5〜6.5</dd></dl><p class="lore">磁鉄鉱などを主とする黒色の細粒、磁石に強く引かれる。</p></div></article><article class="fish" data-num="24" data-kana="ひうちいし" data-site="ミストヴェイル密林|川" data-kind="岩石" data-rank="1" data-price="10">
-<div class="pic" style="fill:#534d48"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>024</b><small>予定</small></div>
+<div class="pic" style="fill:#534d48"><a class="art" href="img/024l.webp" target="_blank" rel="noopener"><img src="img/024.webp" alt="燧石" loading="lazy" width="320" height="123"></a><b>024</b><small>予定</small></div>
 <div class="fb"><h3>燧石<small>ひうちいし · Flint</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>岩石</span></div>
 <dl><dt>採れる所</dt><dd>ミストヴェイル密林 · 川</dd><dt>採り方</dt><dd>川の皿ですくう</dd><dt>重さ</dt><dd>20〜170 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>7</dd></dl><p class="lore">灰黒〜暗褐色の緻密な団塊。</p></div></article><article class="fish" data-num="25" data-kana="きんこうせき" data-site="ミストヴェイル密林|川" data-kind="鉱物" data-rank="1" data-price="10">
-<div class="pic" style="fill:#984523"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>025</b><small>予定</small></div>
+<div class="pic" style="fill:#984523"><a class="art" href="img/025l.webp" target="_blank" rel="noopener"><img src="img/025.webp" alt="金紅石" loading="lazy" width="320" height="123"></a><b>025</b><small>予定</small></div>
 <div class="fb"><h3>金紅石<small>きんこうせき · Rutile</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>鉱物（酸化物）</span></div>
 <dl><dt>採れる所</dt><dd>ミストヴェイル密林 · 川</dd><dt>採り方</dt><dd>川の皿ですくう</dd><dt>重さ</dt><dd>5〜70 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>6〜6.5</dd></dl><p class="lore">赤褐〜金褐色の細長い針状・柱状結晶、強い金属〜金剛光沢。</p></div></article><article class="fish" data-num="26" data-kana="さきん" data-site="ミストヴェイル密林|川" data-kind="鉱物" data-rank="2" data-price="24">
-<div class="pic" style="fill:#eeb42b"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>026</b><small>予定</small></div>
+<div class="pic" style="fill:#eeb42b"><a class="art" href="img/026l.webp" target="_blank" rel="noopener"><img src="img/026.webp" alt="砂金" loading="lazy" width="320" height="123"></a><b>026</b><small>予定</small></div>
 <div class="fb"><h3>砂金<small>さきん · Placer Gold</small></h3>
 <div class="tags"><span class="rk r2">★★ 少なめ</span>
 <span>鉱物（自然元素）</span></div>
 <dl><dt>採れる所</dt><dd>ミストヴェイル密林 · 川</dd><dt>採り方</dt><dd>川の皿ですくう</dd><dt>重さ</dt><dd>1〜6 g</dd><dt>買取</dt><dd>24グリム／個</dd><dt>モース硬度</dt><dd>2.5〜3</dd></dl><p class="lore">山吹色の重い粒や鱗片。</p></div></article><article class="fish" data-num="27" data-kana="じるこん" data-site="ミストヴェイル密林|川" data-kind="鉱物|宝石" data-rank="2" data-price="24">
-<div class="pic" style="fill:#93bcec"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>027</b><small>予定</small></div>
+<div class="pic" style="fill:#93bcec"><a class="art" href="img/027l.webp" target="_blank" rel="noopener"><img src="img/027.webp" alt="ジルコン" loading="lazy" width="320" height="123"></a><b>027</b><small>予定</small></div>
 <div class="fb"><h3>ジルコン<small>じるこん · Zircon</small></h3>
 <div class="tags"><span class="rk r2">★★ 少なめ</span>
 <span>鉱物（ケイ酸塩）</span><span>宝石</span></div>
 <dl><dt>採れる所</dt><dd>ミストヴェイル密林 · 川</dd><dt>採り方</dt><dd>川の皿ですくう</dd><dt>重さ</dt><dd>3〜50 g</dd><dt>買取</dt><dd>24グリム／個</dd><dt>モース硬度</dt><dd>7.5</dd></dl><p class="lore">無色・褐・青など多彩で輝きが強い両錐柱状。</p></div></article><article class="fish" data-num="28" data-kana="おうぎょく" data-site="ミストヴェイル密林|川" data-kind="鉱物|宝石" data-rank="2" data-price="24">
-<div class="pic" style="fill:#efb632"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>028</b><small>予定</small></div>
+<div class="pic" style="fill:#efb632"><a class="art" href="img/028l.webp" target="_blank" rel="noopener"><img src="img/028.webp" alt="黄玉" loading="lazy" width="320" height="123"></a><b>028</b><small>予定</small></div>
 <div class="fb"><h3>黄玉<small>おうぎょく · Topaz</small></h3>
 <div class="tags"><span class="rk r2">★★ 少なめ</span>
 <span>鉱物（ケイ酸塩）</span><span>宝石</span></div>
 <dl><dt>採れる所</dt><dd>ミストヴェイル密林 · 川</dd><dt>採り方</dt><dd>川の皿ですくう</dd><dt>重さ</dt><dd>5〜75 g</dd><dt>買取</dt><dd>24グリム／個</dd><dt>モース硬度</dt><dd>8</dd></dl><p class="lore">無色・黄・水色などの柱状結晶、底面に平らに割れる性質。</p></div></article><article class="fish" data-num="29" data-kana="かいじゅうせき" data-site="ミストヴェイル密林|川" data-kind="鉱物" data-rank="2" data-price="24">
-<div class="pic" style="fill:#f8cd85"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>029</b><small>予定</small></div>
+<div class="pic" style="fill:#f8cd85"><a class="art" href="img/029l.webp" target="_blank" rel="noopener"><img src="img/029.webp" alt="灰重石" loading="lazy" width="320" height="123"></a><b>029</b><small>予定</small></div>
 <div class="fb"><h3>灰重石<small>かいじゅうせき · Scheelite</small></h3>
 <div class="tags"><span class="rk r2">★★ 少なめ</span>
 <span>鉱物（タングステン酸塩）</span></div>
 <dl><dt>採れる所</dt><dd>ミストヴェイル密林 · 川</dd><dt>採り方</dt><dd>川の皿ですくう</dd><dt>重さ</dt><dd>8〜95 g</dd><dt>買取</dt><dd>24グリム／個</dd><dt>モース硬度</dt><dd>4.5〜5</dd></dl><p class="lore">白〜橙黄色の両錐結晶。紫外線で青白く光るものもある。</p></div></article><article class="fish" data-num="30" data-kana="さはっきん" data-site="ミストヴェイル密林|川" data-kind="鉱物" data-rank="3" data-price="48">
-<div class="pic" style="fill:#afb5bc"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>030</b><small>予定</small></div>
+<div class="pic" style="fill:#afb5bc"><a class="art" href="img/030l.webp" target="_blank" rel="noopener"><img src="img/030.webp" alt="砂白金" loading="lazy" width="320" height="123"></a><b>030</b><small>予定</small></div>
 <div class="fb"><h3>砂白金<small>さはっきん · Placer Platinum</small></h3>
 <div class="tags"><span class="rk r3">★★★ 珍しい</span>
 <span>鉱物（自然元素）</span></div>
 <dl><dt>採れる所</dt><dd>ミストヴェイル密林 · 川</dd><dt>採り方</dt><dd>川の皿ですくう</dd><dt>重さ</dt><dd>1〜8 g</dd><dt>買取</dt><dd>48グリム／個</dd><dt>モース硬度</dt><dd>4.5</dd></dl><p class="lore">銀灰色の極めて重い丸粒。</p></div></article><article class="fish" data-num="31" data-kana="ぎょくずい" data-site="エメル海岸|浜" data-kind="鉱物|宝石" data-rank="1" data-price="10">
-<div class="pic" style="fill:#b1cee0"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>031</b><small>予定</small></div>
+<div class="pic" style="fill:#b1cee0"><a class="art" href="img/031l.webp" target="_blank" rel="noopener"><img src="img/031.webp" alt="玉髄" loading="lazy" width="320" height="123"></a><b>031</b><small>予定</small></div>
 <div class="fb"><h3>玉髄<small>ぎょくずい · Chalcedony</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>鉱物（ケイ酸塩）</span><span>宝石</span></div>
 <dl><dt>採れる所</dt><dd>エメル海岸 · 浜</dd><dt>採り方</dt><dd>素手で拾う</dd><dt>重さ</dt><dd>15〜150 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>7</dd></dl><p class="lore">白・淡青・灰色の半透明、蝋光沢の潜晶質塊状。</p></div></article><article class="fish" data-num="32" data-kana="あられいし" data-site="エメル海岸|浜" data-kind="鉱物" data-rank="1" data-price="10">
-<div class="pic" style="fill:#f4d9bd"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>032</b><small>予定</small></div>
+<div class="pic" style="fill:#f4d9bd"><a class="art" href="img/032l.webp" target="_blank" rel="noopener"><img src="img/032.webp" alt="霰石" loading="lazy" width="320" height="123"></a><b>032</b><small>予定</small></div>
 <div class="fb"><h3>霰石<small>あられいし · Aragonite</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>鉱物（炭酸塩）</span></div>
 <dl><dt>採れる所</dt><dd>エメル海岸 · 浜</dd><dt>採り方</dt><dd>素手で拾う</dd><dt>重さ</dt><dd>10〜90 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>3.5〜4</dd></dl><p class="lore">白〜淡橙の針状や、双晶による擬六角柱状。方解石と同じ成分の別結晶。</p></div></article><article class="fish" data-num="33" data-kana="かいりょくせき" data-site="エメル海岸|浜" data-kind="鉱物" data-rank="1" data-price="10">
-<div class="pic" style="fill:#477451"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>033</b><small>予定</small></div>
+<div class="pic" style="fill:#477451"><a class="art" href="img/033l.webp" target="_blank" rel="noopener"><img src="img/033.webp" alt="海緑石" loading="lazy" width="320" height="123"></a><b>033</b><small>予定</small></div>
 <div class="fb"><h3>海緑石<small>かいりょくせき · Glauconite</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>鉱物（ケイ酸塩）</span></div>
 <dl><dt>採れる所</dt><dd>エメル海岸 · 浜</dd><dt>採り方</dt><dd>素手で拾う</dd><dt>重さ</dt><dd>5〜65 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>2</dd></dl><p class="lore">暗緑〜青緑色の艶のない細かな粒の集合、軟らかい。</p></div></article><article class="fish" data-num="34" data-kana="あおめのう" data-site="エメル海岸|浜" data-kind="鉱物|宝石" data-rank="1" data-price="10">
-<div class="pic" style="fill:#83bde7"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>034</b><small>予定</small></div>
+<div class="pic" style="fill:#83bde7"><a class="art" href="img/034l.webp" target="_blank" rel="noopener"><img src="img/034.webp" alt="青瑪瑙" loading="lazy" width="320" height="123"></a><b>034</b><small>予定</small></div>
 <div class="fb"><h3>青瑪瑙<small>あおめのう · Blue Lace Agate</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>鉱物（ケイ酸塩）</span><span>宝石</span></div>
 <dl><dt>採れる所</dt><dd>エメル海岸 · 浜</dd><dt>採り方</dt><dd>素手で拾う</dd><dt>重さ</dt><dd>10〜125 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>7</dd></dl><p class="lore">淡い水色と白の繊細なレース状の縞を持つ潜晶質石英。</p></div></article><article class="fish" data-num="35" data-kana="こはく" data-site="エメル海岸|浜" data-kind="生き物由来|宝石" data-rank="2" data-price="24">
-<div class="pic" style="fill:#e09727"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>035</b><small>予定</small></div>
+<div class="pic" style="fill:#e09727"><a class="art" href="img/035l.webp" target="_blank" rel="noopener"><img src="img/035.webp" alt="琥珀" loading="lazy" width="320" height="123"></a><b>035</b><small>予定</small></div>
 <div class="fb"><h3>琥珀<small>こはく · Amber</small></h3>
 <div class="tags"><span class="rk r2">★★ 少なめ</span>
 <span>生き物由来</span><span>宝石</span></div>
 <dl><dt>採れる所</dt><dd>エメル海岸 · 浜</dd><dt>採り方</dt><dd>素手で拾う</dd><dt>重さ</dt><dd>2〜45 g</dd><dt>買取</dt><dd>24グリム／個</dd><dt>モース硬度</dt><dd>2〜2.5</dd></dl><p class="lore">蜂蜜色の軽い樹脂化石、摩擦で帯電。</p></div></article><article class="fish" data-num="36" data-kana="げっちょうせき" data-site="エメル海岸|浜" data-kind="鉱物|宝石" data-rank="2" data-price="24">
-<div class="pic" style="fill:#b4c5ef"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>036</b><small>予定</small></div>
+<div class="pic" style="fill:#b4c5ef"><a class="art" href="img/036l.webp" target="_blank" rel="noopener"><img src="img/036.webp" alt="月長石" loading="lazy" width="320" height="123"></a><b>036</b><small>予定</small></div>
 <div class="fb"><h3>月長石<small>げっちょうせき · Moonstone</small></h3>
 <div class="tags"><span class="rk r2">★★ 少なめ</span>
 <span>鉱物（ケイ酸塩）</span><span>宝石</span></div>
 <dl><dt>採れる所</dt><dd>エメル海岸 · 浜</dd><dt>採り方</dt><dd>素手で拾う</dd><dt>重さ</dt><dd>12〜95 g</dd><dt>買取</dt><dd>24グリム／個</dd><dt>モース硬度</dt><dd>6〜6.5</dd></dl><p class="lore">乳白〜半透明の長石で、内部から青白い光が浮かぶ。</p></div></article><article class="fish" data-num="37" data-kana="あかさんご" data-site="エメル海岸|浜" data-kind="生き物由来|宝石" data-rank="2" data-price="24">
-<div class="pic" style="fill:#e45141"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>037</b><small>予定</small></div>
+<div class="pic" style="fill:#e45141"><a class="art" href="img/037l.webp" target="_blank" rel="noopener"><img src="img/037.webp" alt="赤珊瑚" loading="lazy" width="320" height="123"></a><b>037</b><small>予定</small></div>
 <div class="fb"><h3>赤珊瑚<small>あかさんご · Red Coral</small></h3>
 <div class="tags"><span class="rk r2">★★ 少なめ</span>
 <span>生き物由来</span><span>宝石</span></div>
 <dl><dt>採れる所</dt><dd>エメル海岸 · 浜</dd><dt>採り方</dt><dd>素手で拾う</dd><dt>重さ</dt><dd>3〜65 g</dd><dt>買取</dt><dd>24グリム／個</dd><dt>モース硬度</dt><dd>3.5</dd></dl><p class="lore">深紅〜桃色の炭酸カルシウム骨格、細い枝状の姿。</p></div></article><article class="fish" data-num="38" data-kana="ひすい" data-site="エメル海岸|浜" data-kind="鉱物|宝石" data-rank="3" data-price="48">
-<div class="pic" style="fill:#58ac81"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>038</b><small>予定</small></div>
+<div class="pic" style="fill:#58ac81"><a class="art" href="img/038l.webp" target="_blank" rel="noopener"><img src="img/038.webp" alt="翡翠" loading="lazy" width="320" height="123"></a><b>038</b><small>予定</small></div>
 <div class="fb"><h3>翡翠<small>ひすい · Jadeite</small></h3>
 <div class="tags"><span class="rk r3">★★★ 珍しい</span>
 <span>鉱物（ケイ酸塩）</span><span>宝石</span></div>
 <dl><dt>採れる所</dt><dd>エメル海岸 · 浜</dd><dt>採り方</dt><dd>素手で拾う</dd><dt>重さ</dt><dd>25〜240 g</dd><dt>買取</dt><dd>48グリム／個</dd><dt>モース硬度</dt><dd>6.5〜7</dd></dl><p class="lore">白・翠緑などの微細結晶が緻密に絡み極めて割れにくい。</p></div></article><article class="fish" data-num="39" data-kana="らりまー" data-site="エメル海岸|浜" data-kind="鉱物|宝石" data-rank="3" data-price="48">
-<div class="pic" style="fill:#53bbdd"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>039</b><small>予定</small></div>
+<div class="pic" style="fill:#53bbdd"><a class="art" href="img/039l.webp" target="_blank" rel="noopener"><img src="img/039.webp" alt="ラリマー" loading="lazy" width="320" height="123"></a><b>039</b><small>予定</small></div>
 <div class="fb"><h3>ラリマー<small>らりまー · Larimar</small></h3>
 <div class="tags"><span class="rk r3">★★★ 珍しい</span>
 <span>鉱物（ケイ酸塩）</span><span>宝石</span></div>
 <dl><dt>採れる所</dt><dd>エメル海岸 · 浜</dd><dt>採り方</dt><dd>素手で拾う</dd><dt>重さ</dt><dd>10〜120 g</dd><dt>買取</dt><dd>48グリム／個</dd><dt>モース硬度</dt><dd>4.5〜5</dd></dl><p class="lore">空色と白の波模様を描く繊維状集合の青いペクトライト。</p></div></article><article class="fish" data-num="40" data-kana="がんえん" data-site="サルタ塩湖跡|岩|地面|鈍色の塩底" data-kind="鉱物" data-rank="1" data-price="10">
-<div class="pic" style="fill:#efc6c4"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>040</b><small>予定</small></div>
+<div class="pic" style="fill:#efc6c4"><a class="art" href="img/040l.webp" target="_blank" rel="noopener"><img src="img/040.webp" alt="岩塩" loading="lazy" width="320" height="123"></a><b>040</b><small>予定</small></div>
 <div class="fb"><h3>岩塩<small>がんえん · Halite</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>鉱物（ハロゲン化物）</span></div>
 <dl><dt>採れる所</dt><dd>サルタ塩湖跡 · 岩 / サルタ塩湖跡 · 地面 / 鈍色の塩底 · 岩 / 鈍色の塩底 · 地面</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>25〜240 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>2.5</dd></dl><p class="lore">無色・白・淡紅の立方体結晶、直交3方向に割れ水に溶ける。</p></div></article><article class="fish" data-num="41" data-kana="せっこう" data-site="サルタ塩湖跡|岩|地面|鈍色の塩底" data-kind="鉱物" data-rank="1" data-price="10">
-<div class="pic" style="fill:#dedee0"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>041</b><small>予定</small></div>
+<div class="pic" style="fill:#dedee0"><a class="art" href="img/041l.webp" target="_blank" rel="noopener"><img src="img/041.webp" alt="石膏" loading="lazy" width="320" height="123"></a><b>041</b><small>予定</small></div>
 <div class="fb"><h3>石膏<small>せっこう · Gypsum</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>鉱物（硫酸塩）</span></div>
 <dl><dt>採れる所</dt><dd>サルタ塩湖跡 · 岩 / サルタ塩湖跡 · 地面 / 鈍色の塩底 · 岩 / 鈍色の塩底 · 地面</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>25〜240 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>2</dd></dl><p class="lore">無色〜白の板状・繊維状、爪で傷つくほど軟らかい。</p></div></article><article class="fish" data-num="42" data-kana="しぜんいおう" data-site="サルタ塩湖跡|岩|鈍色の塩底" data-kind="鉱物" data-rank="1" data-price="10">
-<div class="pic" style="fill:#ebd737"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>042</b><small>予定</small></div>
+<div class="pic" style="fill:#ebd737"><a class="art" href="img/042l.webp" target="_blank" rel="noopener"><img src="img/042.webp" alt="自然硫黄" loading="lazy" width="320" height="123"></a><b>042</b><small>予定</small></div>
 <div class="fb"><h3>自然硫黄<small>しぜんいおう · Native Sulfur</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>鉱物（自然元素）</span></div>
 <dl><dt>採れる所</dt><dd>サルタ塩湖跡 · 岩 / 鈍色の塩底 · 岩</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>25〜240 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>2</dd></dl><p class="lore">鮮やかな黄色の斜方晶系結晶、熱に弱く割れやすい。</p></div></article><article class="fish" data-num="43" data-kana="じゅうしょうせき" data-site="サルタ塩湖跡|岩|地面|鈍色の塩底" data-kind="鉱物" data-rank="1" data-price="10">
-<div class="pic" style="fill:#bdcfee"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>043</b><small>予定</small></div>
+<div class="pic" style="fill:#bdcfee"><a class="art" href="img/043l.webp" target="_blank" rel="noopener"><img src="img/043.webp" alt="重晶石" loading="lazy" width="320" height="123"></a><b>043</b><small>予定</small></div>
 <div class="fb"><h3>重晶石<small>じゅうしょうせき · Barite</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>鉱物（硫酸塩）</span></div>
 <dl><dt>採れる所</dt><dd>サルタ塩湖跡 · 岩 / サルタ塩湖跡 · 地面 / 鈍色の塩底 · 岩 / 鈍色の塩底 · 地面</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>25〜240 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>3.5</dd></dl><p class="lore">白〜淡青の板状結晶で非金属としては非常に重い。</p></div></article><article class="fish" data-num="44" data-kana="ほうしゃ" data-site="サルタ塩湖跡|地面|鈍色の塩底" data-kind="鉱物" data-rank="1" data-price="10">
-<div class="pic" style="fill:#c8d9eb"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>044</b><small>予定</small></div>
+<div class="pic" style="fill:#c8d9eb"><a class="art" href="img/044l.webp" target="_blank" rel="noopener"><img src="img/044.webp" alt="硼砂" loading="lazy" width="320" height="123"></a><b>044</b><small>予定</small></div>
 <div class="fb"><h3>硼砂<small>ほうしゃ · Borax</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>鉱物（ホウ酸塩）</span></div>
 <dl><dt>採れる所</dt><dd>サルタ塩湖跡 · 地面 / 鈍色の塩底 · 地面</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>25〜240 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>2.5</dd></dl><p class="lore">無色〜白の短柱状、乾いた空気で表面が白く粉を吹く。</p></div></article><article class="fish" data-num="45" data-kana="さばくのばら" data-site="サルタ塩湖跡|地面|鈍色の塩底" data-kind="鉱物" data-rank="2" data-price="24">
-<div class="pic" style="fill:#c79868"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>045</b><small>予定</small></div>
+<div class="pic" style="fill:#c79868"><a class="art" href="img/045l.webp" target="_blank" rel="noopener"><img src="img/045.webp" alt="砂漠のバラ" loading="lazy" width="320" height="123"></a><b>045</b><small>予定</small></div>
 <div class="fb"><h3>砂漠のバラ<small>さばくのばら · Desert Rose</small></h3>
 <div class="tags"><span class="rk r2">★★ 少なめ</span>
 <span>鉱物（硫酸塩）</span></div>
 <dl><dt>採れる所</dt><dd>サルタ塩湖跡 · 地面 / 鈍色の塩底 · 地面</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>12〜160 g</dd><dt>買取</dt><dd>24グリム／個</dd><dt>モース硬度</dt><dd>2</dd></dl><p class="lore">砂色の板状結晶がバラの花びらのように重なる。</p></div></article><article class="fish" data-num="46" data-kana="てんせいせき" data-site="サルタ塩湖跡|岩|鈍色の塩底" data-kind="鉱物" data-rank="2" data-price="24">
-<div class="pic" style="fill:#99c4eb"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>046</b><small>予定</small></div>
+<div class="pic" style="fill:#99c4eb"><a class="art" href="img/046l.webp" target="_blank" rel="noopener"><img src="img/046.webp" alt="天青石" loading="lazy" width="320" height="123"></a><b>046</b><small>予定</small></div>
 <div class="fb"><h3>天青石<small>てんせいせき · Celestine</small></h3>
 <div class="tags"><span class="rk r2">★★ 少なめ</span>
 <span>鉱物（硫酸塩）</span></div>
 <dl><dt>採れる所</dt><dd>サルタ塩湖跡 · 岩 / 鈍色の塩底 · 岩</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>12〜160 g</dd><dt>買取</dt><dd>24グリム／個</dd><dt>モース硬度</dt><dd>3.5</dd></dl><p class="lore">澄んだ淡青色の柱状・板状結晶。</p></div></article><article class="fish" data-num="47" data-kana="しんしゃ" data-site="サルタ塩湖跡|岩|鈍色の塩底" data-kind="鉱物" data-rank="2" data-price="24">
-<div class="pic" style="fill:#d33d20"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>047</b><small>予定</small></div>
+<div class="pic" style="fill:#d33d20"><a class="art" href="img/047l.webp" target="_blank" rel="noopener"><img src="img/047.webp" alt="辰砂" loading="lazy" width="320" height="123"></a><b>047</b><small>予定</small></div>
 <div class="fb"><h3>辰砂<small>しんしゃ · Cinnabar</small></h3>
 <div class="tags"><span class="rk r2">★★ 少なめ</span>
 <span>鉱物（硫化物）</span></div>
 <dl><dt>採れる所</dt><dd>サルタ塩湖跡 · 岩 / 鈍色の塩底 · 岩</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>12〜160 g</dd><dt>買取</dt><dd>24グリム／個</dd><dt>モース硬度</dt><dd>2.5</dd></dl><p class="lore">鮮やかな朱赤色の重い結晶で水銀を含む。</p></div></article><article class="fish" data-num="48" data-kana="ふぁいあーおぱーる" data-site="サルタ塩湖跡|地面|鈍色の塩底" data-kind="準鉱物|宝石" data-rank="3" data-price="48">
-<div class="pic" style="fill:#f68121"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>048</b><small>予定</small></div>
+<div class="pic" style="fill:#f68121"><a class="art" href="img/048l.webp" target="_blank" rel="noopener"><img src="img/048.webp" alt="ファイアーオパール" loading="lazy" width="320" height="123"></a><b>048</b><small>予定</small></div>
 <div class="fb"><h3>ファイアーオパール<small>ふぁいあーおぱーる · Fire Opal</small></h3>
 <div class="tags"><span class="rk r3">★★★ 珍しい</span>
 <span>準鉱物</span><span>宝石</span></div>
 <dl><dt>採れる所</dt><dd>サルタ塩湖跡 · 地面 / 鈍色の塩底 · 地面</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>5〜90 g</dd><dt>買取</dt><dd>48グリム／個</dd><dt>モース硬度</dt><dd>6</dd></dl><p class="lore">透明〜半透明の橙・朱赤色の非晶質含水シリカ、遊色を持つ物も。</p></div></article><article class="fish" data-num="49" data-kana="こうえんこう" data-site="サルタ塩湖跡|岩|鈍色の塩底" data-kind="鉱物" data-rank="3" data-price="48">
-<div class="pic" style="fill:#e5541e"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>049</b><small>予定</small></div>
+<div class="pic" style="fill:#e5541e"><a class="art" href="img/049l.webp" target="_blank" rel="noopener"><img src="img/049.webp" alt="紅鉛鉱" loading="lazy" width="320" height="123"></a><b>049</b><small>予定</small></div>
 <div class="fb"><h3>紅鉛鉱<small>こうえんこう · Crocoite</small></h3>
 <div class="tags"><span class="rk r3">★★★ 珍しい</span>
 <span>鉱物（クロム酸塩）</span></div>
 <dl><dt>採れる所</dt><dd>サルタ塩湖跡 · 岩 / 鈍色の塩底 · 岩</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>5〜90 g</dd><dt>買取</dt><dd>48グリム／個</dd><dt>モース硬度</dt><dd>3</dd></dl><p class="lore">鮮烈な橙赤色の細い針状結晶、極めて脆く鉛とクロムを含む。</p></div></article><article class="fish" data-num="50" data-kana="ほうえんこう" data-site="ロックヒル大坑道|ダンジョンの壁" data-kind="鉱物" data-rank="1" data-price="10">
-<div class="pic" style="fill:#7e8593"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>050</b><small>予定</small></div>
+<div class="pic" style="fill:#7e8593"><a class="art" href="img/050l.webp" target="_blank" rel="noopener"><img src="img/050.webp" alt="方鉛鉱" loading="lazy" width="320" height="123"></a><b>050</b><small>予定</small></div>
 <div class="fb"><h3>方鉛鉱<small>ほうえんこう · Galena</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>鉱物（硫化物）</span></div>
 <dl><dt>採れる所</dt><dd>ロックヒル大坑道 · ダンジョンの壁</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>10〜180 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>2.5</dd></dl><p class="lore">銀灰色の金属光沢があり、立方体に割れやすい。</p></div></article><article class="fish" data-num="51" data-kana="せんあえんこう" data-site="ロックヒル大坑道|ダンジョンの壁" data-kind="鉱物" data-rank="1" data-price="10">
-<div class="pic" style="fill:#855132"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>051</b><small>予定</small></div>
+<div class="pic" style="fill:#855132"><a class="art" href="img/051l.webp" target="_blank" rel="noopener"><img src="img/051.webp" alt="閃亜鉛鉱" loading="lazy" width="320" height="123"></a><b>051</b><small>予定</small></div>
 <div class="fb"><h3>閃亜鉛鉱<small>せんあえんこう · Sphalerite</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>鉱物（硫化物）</span></div>
 <dl><dt>採れる所</dt><dd>ロックヒル大坑道 · ダンジョンの壁</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>10〜180 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>3.5〜4</dd></dl><p class="lore">褐・黒・黄の樹脂〜金剛光沢、6方向に完全な劈開。</p></div></article><article class="fish" data-num="52" data-kana="おうどうこう" data-site="ロックヒル大坑道|ダンジョンの壁" data-kind="鉱物" data-rank="1" data-price="10">
-<div class="pic" style="fill:#dcb335"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>052</b><small>予定</small></div>
+<div class="pic" style="fill:#dcb335"><a class="art" href="img/052l.webp" target="_blank" rel="noopener"><img src="img/052.webp" alt="黄銅鉱" loading="lazy" width="320" height="123"></a><b>052</b><small>予定</small></div>
 <div class="fb"><h3>黄銅鉱<small>おうどうこう · Chalcopyrite</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>鉱物（硫化物）</span></div>
 <dl><dt>採れる所</dt><dd>ロックヒル大坑道 · ダンジョンの壁</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>10〜180 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>3.5〜4</dd></dl><p class="lore">真鍮黄色で表面が酸化すると青紫や虹色に曇る。塊状や四面体状。</p></div></article><article class="fish" data-num="53" data-kana="すずいし" data-site="ロックヒル大坑道|ダンジョンの壁" data-kind="鉱物" data-rank="1" data-price="10">
-<div class="pic" style="fill:#5a372e"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>053</b><small>予定</small></div>
+<div class="pic" style="fill:#5a372e"><a class="art" href="img/053l.webp" target="_blank" rel="noopener"><img src="img/053.webp" alt="錫石" loading="lazy" width="320" height="123"></a><b>053</b><small>予定</small></div>
 <div class="fb"><h3>錫石<small>すずいし · Cassiterite</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>鉱物（酸化物）</span></div>
 <dl><dt>採れる所</dt><dd>ロックヒル大坑道 · ダンジョンの壁</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>10〜180 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>6.5</dd></dl><p class="lore">黒褐〜暗赤の金剛光沢、短柱状や膝折れ双晶。</p></div></article><article class="fish" data-num="54" data-kana="せきぼく" data-site="ロックヒル大坑道|ダンジョンの壁" data-kind="鉱物" data-rank="1" data-price="10">
-<div class="pic" style="fill:#454958"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>054</b><small>予定</small></div>
+<div class="pic" style="fill:#454958"><a class="art" href="img/054l.webp" target="_blank" rel="noopener"><img src="img/054.webp" alt="石墨" loading="lazy" width="320" height="123"></a><b>054</b><small>予定</small></div>
 <div class="fb"><h3>石墨<small>せきぼく · Graphite</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>鉱物（自然元素）</span></div>
 <dl><dt>採れる所</dt><dd>ロックヒル大坑道 · ダンジョンの壁</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>10〜180 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>1.5</dd></dl><p class="lore">暗灰〜黒色の金属光沢、薄い六角板状で指に黒く付く。</p></div></article><article class="fish" data-num="55" data-kana="きすいえんこう" data-site="ロックヒル大坑道|ダンジョンの壁" data-kind="鉱物" data-rank="1" data-price="10">
-<div class="pic" style="fill:#747c89"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>055</b><small>予定</small></div>
+<div class="pic" style="fill:#747c89"><a class="art" href="img/055l.webp" target="_blank" rel="noopener"><img src="img/055.webp" alt="輝水鉛鉱" loading="lazy" width="320" height="123"></a><b>055</b><small>予定</small></div>
 <div class="fb"><h3>輝水鉛鉱<small>きすいえんこう · Molybdenite</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>鉱物（硫化物）</span></div>
 <dl><dt>採れる所</dt><dd>ロックヒル大坑道 · ダンジョンの壁</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>10〜180 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>1〜1.5</dd></dl><p class="lore">鉛灰色の金属光沢、薄い六角板状で油のような滑り感。</p></div></article><article class="fish" data-num="56" data-kana="しぜんどう" data-site="ロックヒル大坑道|ダンジョンの壁" data-kind="鉱物" data-rank="2" data-price="24">
-<div class="pic" style="fill:#bf6440"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>056</b><small>予定</small></div>
+<div class="pic" style="fill:#bf6440"><a class="art" href="img/056l.webp" target="_blank" rel="noopener"><img src="img/056.webp" alt="自然銅" loading="lazy" width="320" height="123"></a><b>056</b><small>予定</small></div>
 <div class="fb"><h3>自然銅<small>しぜんどう · Native Copper</small></h3>
 <div class="tags"><span class="rk r2">★★ 少なめ</span>
 <span>鉱物（自然元素）</span></div>
 <dl><dt>採れる所</dt><dd>ロックヒル大坑道 · ダンジョンの壁</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>10〜180 g</dd><dt>買取</dt><dd>24グリム／個</dd><dt>モース硬度</dt><dd>2.5〜3</dd></dl><p class="lore">赤銅色の金属光沢、曲がる展延性があり樹枝状に伸びる。</p></div></article><article class="fish" data-num="57" data-kana="しぜんぎん" data-site="ロックヒル大坑道|ダンジョンの壁" data-kind="鉱物" data-rank="2" data-price="24">
-<div class="pic" style="fill:#ccd2db"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>057</b><small>予定</small></div>
+<div class="pic" style="fill:#ccd2db"><a class="art" href="img/057l.webp" target="_blank" rel="noopener"><img src="img/057.webp" alt="自然銀" loading="lazy" width="320" height="123"></a><b>057</b><small>予定</small></div>
 <div class="fb"><h3>自然銀<small>しぜんぎん · Native Silver</small></h3>
 <div class="tags"><span class="rk r2">★★ 少なめ</span>
 <span>鉱物（自然元素）</span></div>
 <dl><dt>採れる所</dt><dd>ロックヒル大坑道 · ダンジョンの壁</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>10〜180 g</dd><dt>買取</dt><dd>24グリム／個</dd><dt>モース硬度</dt><dd>2.5〜3</dd></dl><p class="lore">銀白色（表面は黒ずみやすい）、針金状や樹枝状に絡み合う。</p></div></article><article class="fish" data-num="58" data-kana="ほたるいし" data-site="ロックヒル大坑道|ダンジョンの壁" data-kind="鉱物" data-rank="2" data-price="24">
-<div class="pic" style="fill:#9365c9"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>058</b><small>予定</small></div>
+<div class="pic" style="fill:#9365c9"><a class="art" href="img/058l.webp" target="_blank" rel="noopener"><img src="img/058.webp" alt="蛍石" loading="lazy" width="320" height="123"></a><b>058</b><small>予定</small></div>
 <div class="fb"><h3>蛍石<small>ほたるいし · Fluorite</small></h3>
 <div class="tags"><span class="rk r2">★★ 少なめ</span>
 <span>鉱物（ハロゲン化物）</span></div>
 <dl><dt>採れる所</dt><dd>ロックヒル大坑道 · ダンジョンの壁</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>10〜180 g</dd><dt>買取</dt><dd>24グリム／個</dd><dt>モース硬度</dt><dd>4</dd></dl><p class="lore">紫・緑・青などの立方体・正八面体、紫外線で蛍光する標本が多い。</p></div></article><article class="fish" data-num="59" data-kana="きぎんこう" data-site="ロックヒル大坑道|ダンジョンの壁" data-kind="鉱物" data-rank="2" data-price="24">
-<div class="pic" style="fill:#494956"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>059</b><small>予定</small></div>
+<div class="pic" style="fill:#494956"><a class="art" href="img/059l.webp" target="_blank" rel="noopener"><img src="img/059.webp" alt="輝銀鉱" loading="lazy" width="320" height="123"></a><b>059</b><small>予定</small></div>
 <div class="fb"><h3>輝銀鉱<small>きぎんこう · Argentite</small></h3>
 <div class="tags"><span class="rk r2">★★ 少なめ</span>
 <span>鉱物（硫化物）</span></div>
 <dl><dt>採れる所</dt><dd>ロックヒル大坑道 · ダンジョンの壁</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>10〜180 g</dd><dt>買取</dt><dd>24グリム／個</dd><dt>モース硬度</dt><dd>2〜2.5</dd></dl><p class="lore">鉛黒色の金属光沢があり、冷えると針銀鉱へ変わる。</p></div></article><article class="fish" data-num="60" data-kana="しぜんきん" data-site="ロックヒル大坑道|ダンジョンの壁" data-kind="鉱物" data-rank="3" data-price="48">
-<div class="pic" style="fill:#f4bc26"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>060</b><small>予定</small></div>
+<div class="pic" style="fill:#f4bc26"><a class="art" href="img/060l.webp" target="_blank" rel="noopener"><img src="img/060.webp" alt="自然金" loading="lazy" width="320" height="123"></a><b>060</b><small>予定</small></div>
 <div class="fb"><h3>自然金<small>しぜんきん · Native Gold</small></h3>
 <div class="tags"><span class="rk r3">★★★ 珍しい</span>
 <span>鉱物（自然元素）</span></div>
 <dl><dt>採れる所</dt><dd>ロックヒル大坑道 · ダンジョンの壁</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>10〜180 g</dd><dt>買取</dt><dd>48グリム／個</dd><dt>モース硬度</dt><dd>2.5〜3</dd></dl><p class="lore">錆びない山吹色、石英脈の中に葉片・樹枝状で出る。</p></div></article><article class="fish" data-num="61" data-kana="おにきす" data-site="地下霊廟|ダンジョンの壁|未発見の地" data-kind="鉱物|宝石" data-rank="1" data-price="10">
-<div class="pic" style="fill:#32323b"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>061</b><small>予定</small></div>
+<div class="pic" style="fill:#32323b"><a class="art" href="img/061l.webp" target="_blank" rel="noopener"><img src="img/061.webp" alt="オニキス" loading="lazy" width="320" height="123"></a><b>061</b><small>予定</small></div>
 <div class="fb"><h3>オニキス<small>おにきす · Onyx</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>鉱物（ケイ酸塩）</span><span>宝石</span></div>
 <dl><dt>採れる所</dt><dd>地下霊廟 · ダンジョンの壁 / 未発見の地 · ダンジョンの壁</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>25〜240 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>7</dd></dl><p class="lore">黒と白の平行な縞（黒単色も含む）を持つ緻密な玉髄。</p></div></article><article class="fish" data-num="62" data-kana="かーねりあん" data-site="地下霊廟|ダンジョンの壁|未発見の地" data-kind="鉱物|宝石" data-rank="1" data-price="10">
-<div class="pic" style="fill:#c75228"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>062</b><small>予定</small></div>
+<div class="pic" style="fill:#c75228"><a class="art" href="img/062l.webp" target="_blank" rel="noopener"><img src="img/062.webp" alt="カーネリアン" loading="lazy" width="320" height="123"></a><b>062</b><small>予定</small></div>
 <div class="fb"><h3>カーネリアン<small>かーねりあん · Carnelian</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>鉱物（ケイ酸塩）</span><span>宝石</span></div>
 <dl><dt>採れる所</dt><dd>地下霊廟 · ダンジョンの壁 / 未発見の地 · ダンジョンの壁</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>25〜240 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>7</dd></dl><p class="lore">半透明の橙赤〜紅褐色の緻密な塊状玉髄。</p></div></article><article class="fish" data-num="63" data-kana="とらめいし" data-site="地下霊廟|ダンジョンの壁|未発見の地" data-kind="鉱物|宝石" data-rank="1" data-price="10">
-<div class="pic" style="fill:#ae7828"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>063</b><small>予定</small></div>
+<div class="pic" style="fill:#ae7828"><a class="art" href="img/063l.webp" target="_blank" rel="noopener"><img src="img/063.webp" alt="虎目石" loading="lazy" width="320" height="123"></a><b>063</b><small>予定</small></div>
 <div class="fb"><h3>虎目石<small>とらめいし · Tiger&#x27;s Eye</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>鉱物（ケイ酸塩）</span><span>宝石</span></div>
 <dl><dt>採れる所</dt><dd>地下霊廟 · ダンジョンの壁 / 未発見の地 · ダンジョンの壁</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>25〜240 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>7</dd></dl><p class="lore">金褐色の絹糸光沢、繊維状の構造により角度で一筋の光の帯が動く石英。</p></div></article><article class="fish" data-num="64" data-kana="こくぎょく" data-site="地下霊廟|ダンジョンの壁|未発見の地" data-kind="生き物由来|宝石" data-rank="1" data-price="10">
-<div class="pic" style="fill:#252431"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>064</b><small>予定</small></div>
+<div class="pic" style="fill:#252431"><a class="art" href="img/064l.webp" target="_blank" rel="noopener"><img src="img/064.webp" alt="黒玉" loading="lazy" width="320" height="123"></a><b>064</b><small>予定</small></div>
 <div class="fb"><h3>黒玉<small>こくぎょく · Jet</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>生き物由来</span><span>宝石</span></div>
 <dl><dt>採れる所</dt><dd>地下霊廟 · ダンジョンの壁 / 未発見の地 · ダンジョンの壁</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>25〜240 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>3</dd></dl><p class="lore">漆黒で非常に軽く、磨くと強い艶が出る太古の木質由来石。</p></div></article><article class="fish" data-num="65" data-kana="ざくろいし" data-site="地下霊廟|ダンジョンの壁|未発見の地" data-kind="鉱物|宝石" data-rank="2" data-price="24">
-<div class="pic" style="fill:#992237"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>065</b><small>予定</small></div>
+<div class="pic" style="fill:#992237"><a class="art" href="img/065l.webp" target="_blank" rel="noopener"><img src="img/065.webp" alt="柘榴石" loading="lazy" width="320" height="123"></a><b>065</b><small>予定</small></div>
 <div class="fb"><h3>柘榴石<small>ざくろいし · Garnet</small></h3>
 <div class="tags"><span class="rk r2">★★ 少なめ</span>
 <span>鉱物（ケイ酸塩）</span><span>宝石</span></div>
 <dl><dt>採れる所</dt><dd>地下霊廟 · ダンジョンの壁 / 未発見の地 · ダンジョンの壁</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>12〜160 g</dd><dt>買取</dt><dd>24グリム／個</dd><dt>モース硬度</dt><dd>7</dd></dl><p class="lore">深紅〜赤褐色（他色種もあり）の十二面体・二十四面体。</p></div></article><article class="fish" data-num="66" data-kana="らぴすらずり" data-site="地下霊廟|ダンジョンの壁|未発見の地" data-kind="岩石|宝石" data-rank="2" data-price="24">
-<div class="pic" style="fill:#2240a3"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>066</b><small>予定</small></div>
+<div class="pic" style="fill:#2240a3"><a class="art" href="img/066l.webp" target="_blank" rel="noopener"><img src="img/066.webp" alt="ラピスラズリ" loading="lazy" width="320" height="123"></a><b>066</b><small>予定</small></div>
 <div class="fb"><h3>ラピスラズリ<small>らぴすらずり · Lapis Lazuli</small></h3>
 <div class="tags"><span class="rk r2">★★ 少なめ</span>
 <span>岩石</span><span>宝石</span></div>
 <dl><dt>採れる所</dt><dd>地下霊廟 · ダンジョンの壁 / 未発見の地 · ダンジョンの壁</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>12〜160 g</dd><dt>買取</dt><dd>24グリム／個</dd><dt>モース硬度</dt><dd>5.5</dd></dl><p class="lore">青金石・方解石・黄鉄鉱などが集まった深い群青の変成岩。</p></div></article><article class="fish" data-num="67" data-kana="きあんこう" data-site="地下霊廟|ダンジョンの壁|未発見の地" data-kind="鉱物" data-rank="2" data-price="24">
-<div class="pic" style="fill:#636c7b"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>067</b><small>予定</small></div>
+<div class="pic" style="fill:#636c7b"><a class="art" href="img/067l.webp" target="_blank" rel="noopener"><img src="img/067.webp" alt="輝安鉱" loading="lazy" width="320" height="123"></a><b>067</b><small>予定</small></div>
 <div class="fb"><h3>輝安鉱<small>きあんこう · Stibnite</small></h3>
 <div class="tags"><span class="rk r2">★★ 少なめ</span>
 <span>鉱物（硫化物）</span></div>
 <dl><dt>採れる所</dt><dd>地下霊廟 · ダンジョンの壁 / 未発見の地 · ダンジョンの壁</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>12〜160 g</dd><dt>買取</dt><dd>24グリム／個</dd><dt>モース硬度</dt><dd>2</dd></dl><p class="lore">銀灰〜鉛黒の強い金属光沢、刀剣状の細長い柱状結晶、アンチモンを含む。</p></div></article><article class="fish" data-num="68" data-kana="すぴねる" data-site="地下霊廟|ダンジョンの壁|未発見の地" data-kind="鉱物|宝石" data-rank="2" data-price="24">
-<div class="pic" style="fill:#cc325a"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>068</b><small>予定</small></div>
+<div class="pic" style="fill:#cc325a"><a class="art" href="img/068l.webp" target="_blank" rel="noopener"><img src="img/068.webp" alt="スピネル" loading="lazy" width="320" height="123"></a><b>068</b><small>予定</small></div>
 <div class="fb"><h3>スピネル<small>すぴねる · Spinel</small></h3>
 <div class="tags"><span class="rk r2">★★ 少なめ</span>
 <span>鉱物（酸化物）</span><span>宝石</span></div>
 <dl><dt>採れる所</dt><dd>地下霊廟 · ダンジョンの壁 / 未発見の地 · ダンジョンの壁</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>12〜160 g</dd><dt>買取</dt><dd>24グリム／個</dd><dt>モース硬度</dt><dd>8</dd></dl><p class="lore">赤・青・紫など多彩な正八面体結晶、紫外線で光る赤色種もある。</p></div></article><article class="fish" data-num="69" data-kana="とるこいし" data-site="地下霊廟|ダンジョンの壁|未発見の地" data-kind="鉱物|宝石" data-rank="2" data-price="24">
-<div class="pic" style="fill:#30b3bb"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>069</b><small>予定</small></div>
+<div class="pic" style="fill:#30b3bb"><a class="art" href="img/069l.webp" target="_blank" rel="noopener"><img src="img/069.webp" alt="トルコ石" loading="lazy" width="320" height="123"></a><b>069</b><small>予定</small></div>
 <div class="fb"><h3>トルコ石<small>とるこいし · Turquoise</small></h3>
 <div class="tags"><span class="rk r2">★★ 少なめ</span>
 <span>鉱物（リン酸塩）</span><span>宝石</span></div>
 <dl><dt>採れる所</dt><dd>地下霊廟 · ダンジョンの壁 / 未発見の地 · ダンジョンの壁</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>12〜160 g</dd><dt>買取</dt><dd>24グリム／個</dd><dt>モース硬度</dt><dd>5.5</dd></dl><p class="lore">空色〜青緑色の不透明な蝋光沢、微細結晶の塊状・脈状。</p></div></article><article class="fish" data-num="70" data-kana="るびー" data-site="地下霊廟|ダンジョンの壁|未発見の地" data-kind="鉱物|宝石" data-rank="3" data-price="48">
-<div class="pic" style="fill:#c91942"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>070</b><small>予定</small></div>
+<div class="pic" style="fill:#c91942"><a class="art" href="img/070l.webp" target="_blank" rel="noopener"><img src="img/070.webp" alt="ルビー" loading="lazy" width="320" height="123"></a><b>070</b><small>予定</small></div>
 <div class="fb"><h3>ルビー<small>るびー · Ruby</small></h3>
 <div class="tags"><span class="rk r3">★★★ 珍しい</span>
 <span>鉱物（酸化物）</span><span>宝石</span></div>
 <dl><dt>採れる所</dt><dd>地下霊廟 · ダンジョンの壁 / 未発見の地 · ダンジョンの壁</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>5〜90 g</dd><dt>買取</dt><dd>48グリム／個</dd><dt>モース硬度</dt><dd>9</dd></dl><p class="lore">微量のクロムで赤く色づいた鋼玉。六角柱や樽のような形。</p></div></article><article class="fish" data-num="71" data-kana="さふぁいあ" data-site="地下霊廟|ダンジョンの壁|未発見の地" data-kind="鉱物|宝石" data-rank="3" data-price="48">
-<div class="pic" style="fill:#234ebe"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>071</b><small>予定</small></div>
+<div class="pic" style="fill:#234ebe"><a class="art" href="img/071l.webp" target="_blank" rel="noopener"><img src="img/071.webp" alt="サファイア" loading="lazy" width="320" height="123"></a><b>071</b><small>予定</small></div>
 <div class="fb"><h3>サファイア<small>さふぁいあ · Sapphire</small></h3>
 <div class="tags"><span class="rk r3">★★★ 珍しい</span>
 <span>鉱物（酸化物）</span><span>宝石</span></div>
 <dl><dt>採れる所</dt><dd>地下霊廟 · ダンジョンの壁 / 未発見の地 · ダンジョンの壁</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>5〜90 g</dd><dt>買取</dt><dd>48グリム／個</dd><dt>モース硬度</dt><dd>9</dd></dl><p class="lore">鉄とチタン等で深青などに発色する鋼玉、六角柱状・両錐状。</p></div></article><article class="fish" data-num="72" data-kana="べにずいしょう" data-site="地底塩窟|ダンジョンの壁|未発見の地" data-kind="鉱物|宝石" data-rank="1" data-price="10">
-<div class="pic" style="fill:#ec9faa"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>072</b><small>予定</small></div>
+<div class="pic" style="fill:#ec9faa"><a class="art" href="img/072l.webp" target="_blank" rel="noopener"><img src="img/072.webp" alt="紅水晶" loading="lazy" width="320" height="123"></a><b>072</b><small>予定</small></div>
 <div class="fb"><h3>紅水晶<small>べにずいしょう · Rose Quartz</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>鉱物（ケイ酸塩）</span><span>宝石</span></div>
 <dl><dt>採れる所</dt><dd>地底塩窟 · ダンジョンの壁 / 未発見の地 · ダンジョンの壁</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>25〜240 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>7</dd></dl><p class="lore">淡い桜色〜桃色の半透明な石英、主に緻密な塊状で産出。</p></div></article><article class="fish" data-num="73" data-kana="きずいしょう" data-site="地底塩窟|ダンジョンの壁|未発見の地" data-kind="鉱物|宝石" data-rank="1" data-price="10">
-<div class="pic" style="fill:#e4aa36"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>073</b><small>予定</small></div>
+<div class="pic" style="fill:#e4aa36"><a class="art" href="img/073l.webp" target="_blank" rel="noopener"><img src="img/073.webp" alt="黄水晶" loading="lazy" width="320" height="123"></a><b>073</b><small>予定</small></div>
 <div class="fb"><h3>黄水晶<small>きずいしょう · Citrine</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>鉱物（ケイ酸塩）</span><span>宝石</span></div>
 <dl><dt>採れる所</dt><dd>地底塩窟 · ダンジョンの壁 / 未発見の地 · ダンジョンの壁</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>25〜240 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>7</dd></dl><p class="lore">透明な淡黄〜蜂蜜色の六角柱状結晶、鉄分などで色づく石英。</p></div></article><article class="fish" data-num="74" data-kana="とうせっこう" data-site="地底塩窟|ダンジョンの壁|未発見の地" data-kind="鉱物" data-rank="1" data-price="10">
-<div class="pic" style="fill:#c8e3e7"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>074</b><small>予定</small></div>
+<div class="pic" style="fill:#c8e3e7"><a class="art" href="img/074l.webp" target="_blank" rel="noopener"><img src="img/074.webp" alt="透石膏" loading="lazy" width="320" height="123"></a><b>074</b><small>予定</small></div>
 <div class="fb"><h3>透石膏<small>とうせっこう · Selenite</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>鉱物（硫酸塩）</span></div>
 <dl><dt>採れる所</dt><dd>地底塩窟 · ダンジョンの壁 / 未発見の地 · ダンジョンの壁</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>25〜240 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>2</dd></dl><p class="lore">無色透明でガラス〜真珠光沢の長い柱状・板状の石膏結晶。</p></div></article><article class="fish" data-num="75" data-kana="べにうんも" data-site="地底塩窟|ダンジョンの壁|未発見の地" data-kind="鉱物" data-rank="1" data-price="10">
-<div class="pic" style="fill:#d79ac4"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>075</b><small>予定</small></div>
+<div class="pic" style="fill:#d79ac4"><a class="art" href="img/075l.webp" target="_blank" rel="noopener"><img src="img/075.webp" alt="紅雲母" loading="lazy" width="320" height="123"></a><b>075</b><small>予定</small></div>
 <div class="fb"><h3>紅雲母<small>べにうんも · Lepidolite</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>鉱物（ケイ酸塩）</span></div>
 <dl><dt>採れる所</dt><dd>地底塩窟 · ダンジョンの壁 / 未発見の地 · ダンジョンの壁</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>25〜240 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>3</dd></dl><p class="lore">淡紅紫〜薄桃色の真珠光沢、鱗片状・板状の雲母。</p></div></article><article class="fish" data-num="76" data-kana="むらさきずいしょう" data-site="地底塩窟|ダンジョンの壁|未発見の地" data-kind="鉱物|宝石" data-rank="2" data-price="24">
-<div class="pic" style="fill:#8846b2"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>076</b><small>予定</small></div>
+<div class="pic" style="fill:#8846b2"><a class="art" href="img/076l.webp" target="_blank" rel="noopener"><img src="img/076.webp" alt="紫水晶" loading="lazy" width="320" height="123"></a><b>076</b><small>予定</small></div>
 <div class="fb"><h3>紫水晶<small>むらさきずいしょう · Amethyst</small></h3>
 <div class="tags"><span class="rk r2">★★ 少なめ</span>
 <span>鉱物（ケイ酸塩）</span><span>宝石</span></div>
 <dl><dt>採れる所</dt><dd>地底塩窟 · ダンジョンの壁 / 未発見の地 · ダンジョンの壁</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>12〜160 g</dd><dt>買取</dt><dd>24グリム／個</dd><dt>モース硬度</dt><dd>7</dd></dl><p class="lore">淡紫〜濃紫の透明な六角柱状、空洞の内側に群生しやすい。</p></div></article><article class="fish" data-num="77" data-kana="でんきせき" data-site="地底塩窟|ダンジョンの壁|未発見の地" data-kind="鉱物|宝石" data-rank="2" data-price="24">
-<div class="pic" style="fill:#287950"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>077</b><small>予定</small></div>
+<div class="pic" style="fill:#287950"><a class="art" href="img/077l.webp" target="_blank" rel="noopener"><img src="img/077.webp" alt="電気石" loading="lazy" width="320" height="123"></a><b>077</b><small>予定</small></div>
 <div class="fb"><h3>電気石<small>でんきせき · Tourmaline</small></h3>
 <div class="tags"><span class="rk r2">★★ 少なめ</span>
 <span>鉱物（ケイ酸塩）</span><span>宝石</span></div>
 <dl><dt>採れる所</dt><dd>地底塩窟 · ダンジョンの壁 / 未発見の地 · ダンジョンの壁</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>12〜160 g</dd><dt>買取</dt><dd>24グリム／個</dd><dt>モース硬度</dt><dd>7.5</dd></dl><p class="lore">黒・緑・桃・青など多彩な丸みのある三角柱状、加熱で帯電。</p></div></article><article class="fish" data-num="78" data-kana="らぶらどらいと" data-site="地底塩窟|ダンジョンの壁|未発見の地" data-kind="鉱物|宝石" data-rank="2" data-price="24">
-<div class="pic" style="fill:#416387"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>078</b><small>予定</small></div>
+<div class="pic" style="fill:#416387"><a class="art" href="img/078l.webp" target="_blank" rel="noopener"><img src="img/078.webp" alt="ラブラドライト" loading="lazy" width="320" height="123"></a><b>078</b><small>予定</small></div>
 <div class="fb"><h3>ラブラドライト<small>らぶらどらいと · Labradorite</small></h3>
 <div class="tags"><span class="rk r2">★★ 少なめ</span>
 <span>鉱物（ケイ酸塩）</span><span>宝石</span></div>
 <dl><dt>採れる所</dt><dd>地底塩窟 · ダンジョンの壁 / 未発見の地 · ダンジョンの壁</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>12〜160 g</dd><dt>買取</dt><dd>24グリム／個</dd><dt>モース硬度</dt><dd>6</dd></dl><p class="lore">暗灰色の板状・塊状だが、特定の角度で青・緑・金の強い閃光。</p></div></article><article class="fish" data-num="79" data-kana="あくあまりん" data-site="地底塩窟|ダンジョンの壁|未発見の地" data-kind="鉱物|宝石" data-rank="3" data-price="48">
-<div class="pic" style="fill:#56c7df"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>079</b><small>予定</small></div>
+<div class="pic" style="fill:#56c7df"><a class="art" href="img/079l.webp" target="_blank" rel="noopener"><img src="img/079.webp" alt="アクアマリン" loading="lazy" width="320" height="123"></a><b>079</b><small>予定</small></div>
 <div class="fb"><h3>アクアマリン<small>あくあまりん · Aquamarine</small></h3>
 <div class="tags"><span class="rk r3">★★★ 珍しい</span>
 <span>鉱物（ケイ酸塩）</span><span>宝石</span></div>
 <dl><dt>採れる所</dt><dd>地底塩窟 · ダンジョンの壁 / 未発見の地 · ダンジョンの壁</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>5〜90 g</dd><dt>買取</dt><dd>48グリム／個</dd><dt>モース硬度</dt><dd>8</dd></dl><p class="lore">澄んだ淡青〜水色の六角柱状、緑柱石の青い変種。</p></div></article><article class="fish" data-num="80" data-kana="えめらるど" data-site="地底塩窟|ダンジョンの壁|未発見の地" data-kind="鉱物|宝石" data-rank="3" data-price="48">
-<div class="pic" style="fill:#139960"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>080</b><small>予定</small></div>
+<div class="pic" style="fill:#139960"><a class="art" href="img/080l.webp" target="_blank" rel="noopener"><img src="img/080.webp" alt="エメラルド" loading="lazy" width="320" height="123"></a><b>080</b><small>予定</small></div>
 <div class="fb"><h3>エメラルド<small>えめらるど · Emerald</small></h3>
 <div class="tags"><span class="rk r3">★★★ 珍しい</span>
 <span>鉱物（ケイ酸塩）</span><span>宝石</span></div>
 <dl><dt>採れる所</dt><dd>地底塩窟 · ダンジョンの壁 / 未発見の地 · ダンジョンの壁</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>5〜90 g</dd><dt>買取</dt><dd>48グリム／個</dd><dt>モース硬度</dt><dd>8</dd></dl><p class="lore">深い緑の六角柱状（緑柱石の変種）、内部の傷や内包物が多い。</p></div></article><article class="fish" data-num="81" data-kana="りょうまんがんこう" data-site="地底塩窟|ダンジョンの壁|未発見の地" data-kind="鉱物" data-rank="3" data-price="48">
-<div class="pic" style="fill:#e86b92"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>081</b><small>予定</small></div>
+<div class="pic" style="fill:#e86b92"><a class="art" href="img/081l.webp" target="_blank" rel="noopener"><img src="img/081.webp" alt="菱マンガン鉱" loading="lazy" width="320" height="123"></a><b>081</b><small>予定</small></div>
 <div class="fb"><h3>菱マンガン鉱<small>りょうまんがんこう · Rhodochrosite</small></h3>
 <div class="tags"><span class="rk r3">★★★ 珍しい</span>
 <span>鉱物（炭酸塩）</span></div>
 <dl><dt>採れる所</dt><dd>地底塩窟 · ダンジョンの壁 / 未発見の地 · ダンジョンの壁</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>5〜90 g</dd><dt>買取</dt><dd>48グリム／個</dd><dt>モース硬度</dt><dd>4</dd></dl><p class="lore">鮮やかな薔薇色〜桃色、菱面体結晶や白縞を伴う鍾乳状。</p></div></article><article class="fish" data-num="82" data-kana="らんしょうせき" data-site="地底塩窟|ダンジョンの壁|未発見の地" data-kind="鉱物" data-rank="3" data-price="48">
-<div class="pic" style="fill:#396fb3"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>082</b><small>予定</small></div>
+<div class="pic" style="fill:#396fb3"><a class="art" href="img/082l.webp" target="_blank" rel="noopener"><img src="img/082.webp" alt="藍晶石" loading="lazy" width="320" height="123"></a><b>082</b><small>予定</small></div>
 <div class="fb"><h3>藍晶石<small>らんしょうせき · Kyanite</small></h3>
 <div class="tags"><span class="rk r3">★★★ 珍しい</span>
 <span>鉱物（ケイ酸塩）</span></div>
 <dl><dt>採れる所</dt><dd>地底塩窟 · ダンジョンの壁 / 未発見の地 · ダンジョンの壁</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>5〜90 g</dd><dt>買取</dt><dd>48グリム／個</dd><dt>モース硬度</dt><dd>4.5〜5 / 6.5〜7</dd></dl><p class="lore">澄んだ青色の刃状柱状で、結晶の向きにより硬度が異なる。</p></div></article><article class="fish" data-num="83" data-kana="だいやもんど" data-site="ロックヒル大坑道|ダンジョンの壁" data-kind="鉱物|宝石" data-rank="4" data-price="72">
-<div class="pic" style="fill:#bce4f3"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>083</b><small>予定</small></div>
+<div class="pic" style="fill:#bce4f3"><a class="art" href="img/083l.webp" target="_blank" rel="noopener"><img src="img/083.webp" alt="ダイヤモンド" loading="lazy" width="320" height="123"></a><b>083</b><small>予定</small></div>
 <div class="fb"><h3>ダイヤモンド<small>だいやもんど · Diamond</small></h3>
 <div class="tags"><span class="rk r4">★★★★ 特に珍しい</span>
 <span>鉱物（自然元素）</span><span>宝石</span></div>
 <dl><dt>採れる所</dt><dd>ロックヒル大坑道 · ダンジョンの壁</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>2〜55 g</dd><dt>買取</dt><dd>72グリム／個</dd><dt>モース硬度</dt><dd>10</dd></dl><p class="lore">無色透明なものなどがあり、正八面体の結晶や強い輝きが特徴。</p></div></article><article class="fish" data-num="84" data-kana="あれきさんどらいと" data-site="地下霊廟|ダンジョンの壁|未発見の地" data-kind="鉱物|宝石" data-rank="4" data-price="72">
-<div class="pic" style="fill:#277c74"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>084</b><small>予定</small></div>
+<div class="pic" style="fill:#277c74"><a class="art" href="img/084l.webp" target="_blank" rel="noopener"><img src="img/084.webp" alt="アレキサンドライト" loading="lazy" width="320" height="123"></a><b>084</b><small>予定</small></div>
 <div class="fb"><h3>アレキサンドライト<small>あれきさんどらいと · Alexandrite</small></h3>
 <div class="tags"><span class="rk r4">★★★★ 特に珍しい</span>
 <span>鉱物（酸化物）</span><span>宝石</span></div>
 <dl><dt>採れる所</dt><dd>地下霊廟 · ダンジョンの壁 / 未発見の地 · ダンジョンの壁</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>2〜55 g</dd><dt>買取</dt><dd>72グリム／個</dd><dt>モース硬度</dt><dd>8.5</dd></dl><p class="lore">日光で青緑、暖色の灯火で赤紫に色が変わる金緑石の変種。</p></div></article><article class="fish" data-num="85" data-kana="たんざないと" data-site="ヴェルダン高原|岩|モルガ胞子林" data-kind="鉱物|宝石" data-rank="4" data-price="72">
-<div class="pic" style="fill:#5956c3"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>085</b><small>予定</small></div>
+<div class="pic" style="fill:#5956c3"><a class="art" href="img/085l.webp" target="_blank" rel="noopener"><img src="img/085.webp" alt="タンザナイト" loading="lazy" width="320" height="123"></a><b>085</b><small>予定</small></div>
 <div class="fb"><h3>タンザナイト<small>たんざないと · Tanzanite</small></h3>
 <div class="tags"><span class="rk r4">★★★★ 特に珍しい</span>
 <span>鉱物（ケイ酸塩）</span><span>宝石</span></div>
 <dl><dt>採れる所</dt><dd>ヴェルダン高原 · 岩 / モルガ胞子林 · 岩</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>2〜55 g</dd><dt>買取</dt><dd>72グリム／個</dd><dt>モース硬度</dt><dd>6.5</dd></dl><p class="lore">見る角度で青や紫などに色が変わって見える、ゾイサイトの一種。</p></div></article><article class="fish" data-num="86" data-kana="ぶらっくおぱーる" data-site="サルタ塩湖跡|地面|鈍色の塩底" data-kind="準鉱物|宝石" data-rank="4" data-price="72">
-<div class="pic" style="fill:#294663"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>086</b><small>予定</small></div>
+<div class="pic" style="fill:#294663"><a class="art" href="img/086l.webp" target="_blank" rel="noopener"><img src="img/086.webp" alt="ブラックオパール" loading="lazy" width="320" height="123"></a><b>086</b><small>予定</small></div>
 <div class="fb"><h3>ブラックオパール<small>ぶらっくおぱーる · Black Opal</small></h3>
 <div class="tags"><span class="rk r4">★★★★ 特に珍しい</span>
 <span>準鉱物</span><span>宝石</span></div>
 <dl><dt>採れる所</dt><dd>サルタ塩湖跡 · 地面 / 鈍色の塩底 · 地面</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>2〜55 g</dd><dt>買取</dt><dd>72グリム／個</dd><dt>モース硬度</dt><dd>6</dd></dl><p class="lore">暗い灰〜漆黒の地に虹色の遊色が閃く非晶質の含水シリカ。</p></div></article><article class="fish" data-num="87" data-kana="べにとあいと" data-site="地底塩窟|ダンジョンの壁|未発見の地" data-kind="鉱物|宝石" data-rank="4" data-price="72">
-<div class="pic" style="fill:#2448bc"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>087</b><small>予定</small></div>
+<div class="pic" style="fill:#2448bc"><a class="art" href="img/087l.webp" target="_blank" rel="noopener"><img src="img/087.webp" alt="ベニトアイト" loading="lazy" width="320" height="123"></a><b>087</b><small>予定</small></div>
 <div class="fb"><h3>ベニトアイト<small>べにとあいと · Benitoite</small></h3>
 <div class="tags"><span class="rk r4">★★★★ 特に珍しい</span>
 <span>鉱物（ケイ酸塩）</span><span>宝石</span></div>
 <dl><dt>採れる所</dt><dd>地底塩窟 · ダンジョンの壁 / 未発見の地 · ダンジョンの壁</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>2〜55 g</dd><dt>買取</dt><dd>72グリム／個</dd><dt>モース硬度</dt><dd>6.5</dd></dl><p class="lore">深い青色の三角形板状・両錐結晶、紫外線で鮮やかに青白く蛍光。</p></div></article><article class="fish" data-num="88" data-kana="せきてついんせき" data-site="ロックヒル西部|地面" data-kind="隕石" data-rank="4" data-price="72">
-<div class="pic" style="fill:#84914b"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>088</b><small>予定</small></div>
+<div class="pic" style="fill:#84914b"><a class="art" href="img/088l.webp" target="_blank" rel="noopener"><img src="img/088.webp" alt="石鉄隕石" loading="lazy" width="320" height="123"></a><b>088</b><small>予定</small></div>
 <div class="fb"><h3>石鉄隕石<small>せきてついんせき · Stony-Iron Meteorite</small></h3>
 <div class="tags"><span class="rk r4">★★★★ 特に珍しい</span>
 <span>隕石</span></div>
 <dl><dt>採れる所</dt><dd>ロックヒル西部 · 地面</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>90〜530 g</dd><dt>買取</dt><dd>72グリム／個</dd><dt>モース硬度</dt><dd>約4.5〜7</dd></dl><p class="lore">銀色の金属の中に黄緑色の橄欖石が散るものがある。</p></div></article><article class="fish" data-num="89" data-kana="てついんせき" data-site="サルタ塩湖跡|地面|鈍色の塩底" data-kind="隕石" data-rank="4" data-price="72">
-<div class="pic" style="fill:#626977"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>089</b><small>予定</small></div>
+<div class="pic" style="fill:#626977"><a class="art" href="img/089l.webp" target="_blank" rel="noopener"><img src="img/089.webp" alt="鉄隕石" loading="lazy" width="320" height="123"></a><b>089</b><small>予定</small></div>
 <div class="fb"><h3>鉄隕石<small>てついんせき · Iron Meteorite</small></h3>
 <div class="tags"><span class="rk r4">★★★★ 特に珍しい</span>
 <span>隕石</span></div>
 <dl><dt>採れる所</dt><dd>サルタ塩湖跡 · 地面 / 鈍色の塩底 · 地面</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>90〜530 g</dd><dt>買取</dt><dd>72グリム／個</dd><dt>モース硬度</dt><dd>4.5</dd></dl><p class="lore">銀灰色の鉄とニッケルが主成分。ずっしりと重い。</p></div></article><article class="fish" data-num="90" data-kana="もるだばいと" data-site="ヴェルダン高原|地面|モルガ胞子林" data-kind="天然ガラス|宝石" data-rank="4" data-price="72">
-<div class="pic" style="fill:#5a8139"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>090</b><small>予定</small></div>
+<div class="pic" style="fill:#5a8139"><a class="art" href="img/090l.webp" target="_blank" rel="noopener"><img src="img/090.webp" alt="モルダバイト" loading="lazy" width="320" height="123"></a><b>090</b><small>予定</small></div>
 <div class="fb"><h3>モルダバイト<small>もるだばいと · Moldavite</small></h3>
 <div class="tags"><span class="rk r4">★★★★ 特に珍しい</span>
 <span>天然ガラス（隕石衝突由来）</span><span>宝石</span></div>
 <dl><dt>採れる所</dt><dd>ヴェルダン高原 · 地面 / モルガ胞子林 · 地面</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>2〜55 g</dd><dt>買取</dt><dd>72グリム／個</dd><dt>モース硬度</dt><dd>5.5</dd></dl><p class="lore">透き通る深緑〜オリーブ色の非晶質ガラス、表面に独特の凹凸。</p></div></article><article class="fish" data-num="91" data-kana="しろだいりせき" data-site="ロックヒル西部|岩|ロックヒル大坑道|ダンジョンの壁" data-kind="岩石" data-rank="1" data-price="10">
-<div class="pic" style="fill:#e3e2dd"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>091</b><small>予定</small></div>
+<div class="pic" style="fill:#e3e2dd"><a class="art" href="img/091l.webp" target="_blank" rel="noopener"><img src="img/091.webp" alt="白大理石" loading="lazy" width="320" height="123"></a><b>091</b><small>予定</small></div>
 <div class="fb"><h3>白大理石<small>しろだいりせき · White Marble</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>岩石</span></div>
 <dl><dt>採れる所</dt><dd>ロックヒル西部 · 岩 / ロックヒル大坑道 · ダンジョンの壁</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>80〜480 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>約3</dd></dl><p class="lore">純白〜乳白の緻密な変成岩、磨くと柔らかな艶。</p></div></article><article class="fish" data-num="92" data-kana="かこうがん" data-site="ロックヒル西部|岩|地面" data-kind="岩石" data-rank="1" data-price="10">
-<div class="pic" style="fill:#b6afac"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>092</b><small>予定</small></div>
+<div class="pic" style="fill:#b6afac"><a class="art" href="img/092l.webp" target="_blank" rel="noopener"><img src="img/092.webp" alt="花崗岩" loading="lazy" width="320" height="123"></a><b>092</b><small>予定</small></div>
 <div class="fb"><h3>花崗岩<small>かこうがん · Granite</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>岩石</span></div>
 <dl><dt>採れる所</dt><dd>ロックヒル西部 · 岩 / ロックヒル西部 · 地面</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>80〜480 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>約6</dd></dl><p class="lore">白灰に黒粒が散る堅牢な深成岩。</p></div></article><article class="fish" data-num="93" data-kana="せっかいがん" data-site="ロックヒル西部|岩|地面" data-kind="岩石" data-rank="1" data-price="10">
-<div class="pic" style="fill:#cdc3af"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>093</b><small>予定</small></div>
+<div class="pic" style="fill:#cdc3af"><a class="art" href="img/093l.webp" target="_blank" rel="noopener"><img src="img/093.webp" alt="石灰岩" loading="lazy" width="320" height="123"></a><b>093</b><small>予定</small></div>
 <div class="fb"><h3>石灰岩<small>せっかいがん · Limestone</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>岩石</span></div>
 <dl><dt>採れる所</dt><dd>ロックヒル西部 · 岩 / ロックヒル西部 · 地面</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>80〜480 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>約3</dd></dl><p class="lore">白・灰・淡褐の緻密な堆積岩、酸に触れると発泡。</p></div></article><article class="fish" data-num="94" data-kana="さがん" data-site="ロックヒル西部|岩|地面" data-kind="岩石" data-rank="1" data-price="10">
-<div class="pic" style="fill:#bd9260"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>094</b><small>予定</small></div>
+<div class="pic" style="fill:#bd9260"><a class="art" href="img/094l.webp" target="_blank" rel="noopener"><img src="img/094.webp" alt="砂岩" loading="lazy" width="320" height="123"></a><b>094</b><small>予定</small></div>
 <div class="fb"><h3>砂岩<small>さがん · Sandstone</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>岩石</span></div>
 <dl><dt>採れる所</dt><dd>ロックヒル西部 · 岩 / ロックヒル西部 · 地面</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>80〜480 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>約6</dd></dl><p class="lore">砂粒が固まった黄褐〜灰色の堆積岩。</p></div></article><article class="fish" data-num="95" data-kana="げんぶがん" data-site="ロックヒル西部|岩" data-kind="岩石" data-rank="1" data-price="10">
-<div class="pic" style="fill:#3f4752"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>095</b><small>予定</small></div>
+<div class="pic" style="fill:#3f4752"><a class="art" href="img/095l.webp" target="_blank" rel="noopener"><img src="img/095.webp" alt="玄武岩" loading="lazy" width="320" height="123"></a><b>095</b><small>予定</small></div>
 <div class="fb"><h3>玄武岩<small>げんぶがん · Basalt</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>岩石</span></div>
 <dl><dt>採れる所</dt><dd>ロックヒル西部 · 岩</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>80〜480 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>約6</dd></dl><p class="lore">黒〜暗灰色の緻密で重い火山岩、柱状節理も。</p></div></article><article class="fish" data-num="96" data-kana="ねんばんがん" data-site="ロックヒル西部|岩" data-kind="岩石" data-rank="1" data-price="10">
-<div class="pic" style="fill:#535865"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>096</b><small>予定</small></div>
+<div class="pic" style="fill:#535865"><a class="art" href="img/096l.webp" target="_blank" rel="noopener"><img src="img/096.webp" alt="粘板岩" loading="lazy" width="320" height="123"></a><b>096</b><small>予定</small></div>
 <div class="fb"><h3>粘板岩<small>ねんばんがん · Slate</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>岩石</span></div>
 <dl><dt>採れる所</dt><dd>ロックヒル西部 · 岩</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>80〜480 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>約4</dd></dl><p class="lore">暗灰〜黒の変成岩、薄い平らな板に割れる。</p></div></article><article class="fish" data-num="97" data-kana="かるいし" data-site="ロックヒル西部|地面" data-kind="岩石" data-rank="1" data-price="10">
-<div class="pic" style="fill:#cdc9bd"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>097</b><small>予定</small></div>
+<div class="pic" style="fill:#cdc9bd"><a class="art" href="img/097l.webp" target="_blank" rel="noopener"><img src="img/097.webp" alt="軽石" loading="lazy" width="320" height="123"></a><b>097</b><small>予定</small></div>
 <div class="fb"><h3>軽石<small>かるいし · Pumice</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>岩石</span></div>
 <dl><dt>採れる所</dt><dd>ロックヒル西部 · 地面</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>20〜120 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>約6</dd></dl><p class="lore">白〜淡灰色の火山岩。細かな穴が多く、水に浮くものもある。</p></div></article><article class="fish" data-num="98" data-kana="ぎょうかいがん" data-site="ロックヒル西部|岩|地面" data-kind="岩石" data-rank="1" data-price="10">
-<div class="pic" style="fill:#a2ae96"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>098</b><small>予定</small></div>
+<div class="pic" style="fill:#a2ae96"><a class="art" href="img/098l.webp" target="_blank" rel="noopener"><img src="img/098.webp" alt="凝灰岩" loading="lazy" width="320" height="123"></a><b>098</b><small>予定</small></div>
 <div class="fb"><h3>凝灰岩<small>ぎょうかいがん · Tuff</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>岩石</span></div>
 <dl><dt>採れる所</dt><dd>ロックヒル西部 · 岩 / ロックヒル西部 · 地面</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>80〜480 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>約4</dd></dl><p class="lore">火山灰が固まってできた淡灰〜淡緑色の火砕岩。</p></div></article><article class="fish" data-num="99" data-kana="はんがん" data-site="ロックヒル西部|岩|ロックヒル大坑道|ダンジョンの壁" data-kind="岩石" data-rank="1" data-price="10">
-<div class="pic" style="fill:#874754"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>099</b><small>予定</small></div>
+<div class="pic" style="fill:#874754"><a class="art" href="img/099l.webp" target="_blank" rel="noopener"><img src="img/099.webp" alt="斑岩" loading="lazy" width="320" height="123"></a><b>099</b><small>予定</small></div>
 <div class="fb"><h3>斑岩<small>はんがん · Porphyry</small></h3>
 <div class="tags"><span class="rk r1">★ よく出る</span>
 <span>岩石</span></div>
 <dl><dt>採れる所</dt><dd>ロックヒル西部 · 岩 / ロックヒル大坑道 · ダンジョンの壁</dd><dt>採り方</dt><dd>鉄のつるはしで掘る</dd><dt>重さ</dt><dd>80〜480 g</dd><dt>買取</dt><dd>10グリム／個</dd><dt>モース硬度</dt><dd>約6</dd></dl><p class="lore">暗紫赤などの地に白い粒が散る火成岩。</p></div></article><article class="fish" data-num="100" data-kana="くろだいりせき" data-site="ロックヒル大坑道|ダンジョンの壁" data-kind="岩石" data-rank="2" data-price="24">
-<div class="pic" style="fill:#292930"><svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="105" rx="67" ry="7" fill="#543815" opacity=".12"/>
-<g stroke="#253d50" stroke-opacity=".25" stroke-linejoin="round">
-<path d="M76 104 47 81 42 49 69 59 97 96Z"/>
-<path d="M105 104 128 54 161 36 154 74 128 104Z"/>
-<path d="M73 97 73 41 103 8 129 40 129 96 102 108Z"/>
-</g><path fill="white" opacity=".52" d="M73 41 103 8 94 51 94 103 73 97Z M42 49 69 59 58 70Z M128 54 161 36 139 65Z"/>
-<path fill="#132839" opacity=".32" d="M94 51 129 40 129 96 102 108 94 103Z M139 65 161 36 154 74 128 104Z M42 49 58 70 76 104 47 81Z"/>
-<path fill="white" opacity=".36" d="M103 8 129 40 94 51Z M79 49 83 51 83 88 79 84Z"/>
-</svg><b>100</b><small>予定</small></div>
+<div class="pic" style="fill:#292930"><a class="art" href="img/100l.webp" target="_blank" rel="noopener"><img src="img/100.webp" alt="黒大理石" loading="lazy" width="320" height="123"></a><b>100</b><small>予定</small></div>
 <div class="fb"><h3>黒大理石<small>くろだいりせき · Black Marble</small></h3>
 <div class="tags"><span class="rk r2">★★ 少なめ</span>
 <span>岩石</span></div>
